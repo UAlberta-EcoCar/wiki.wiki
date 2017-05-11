@@ -4,7 +4,7 @@
 [https://github.com/UAlberta-EcoCar/wiki/wiki/PCB-Design-Guidelines PCB Design]
 
 == Design Documentation: ==
-=== Fuel Cell System ===
+=== Fuel Cell System: ===
 [blank System Overview] <br>
 [blank Power Diagram] <br>
 [blank Relay Board] <br>
