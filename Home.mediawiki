@@ -5,10 +5,10 @@
 
 == Design Documentation: ==
 === Fuel Cell System: ===
-[blank System Overview] <br>
-[blank Power Diagram] <br>
-[blank Relay Board] <br>
-[blank Mosfet Board] <br>
-[blank Sensor Diagram] <br>
-[blank Fuel Cell Controller] <br>
-[blank Hydrogen Sensor] <br>
+[https://github.com/UAlberta-EcoCar/wiki/wiki/Blank-Page System Overview] <br>
+[https://github.com/UAlberta-EcoCar/wiki/wiki/Blank-Page Power Diagram] <br>
+[https://github.com/UAlberta-EcoCar/wiki/wiki/Blank-Page Relay Board] <br>
+[https://github.com/UAlberta-EcoCar/wiki/wiki/Blank-Page Mosfet Board] <br>
+[https://github.com/UAlberta-EcoCar/wiki/wiki/Blank-Page Sensor Diagram] <br>
+[https://github.com/UAlberta-EcoCar/wiki/wiki/Blank-Page Fuel Cell Controller] <br>
+[https://github.com/UAlberta-EcoCar/wiki/wiki/Blank-Page Hydrogen Sensor] <br>
