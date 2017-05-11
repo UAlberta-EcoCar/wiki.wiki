@@ -33,7 +33,7 @@ What has seemed to work best is to use 0603 resistors with the [https://github.c
 === Resistance Values ===
 The number of resistors lying around can be greatly reduced by using the same values for common purposes across all boards.
 ==== Powering an LED ====
-[[File:led_resistors.png]] <br>
+[[File:images/led_resistors.png]] <br>
 Use a 1k ohm resistor for limiting the current to an LED if it is powered by 5V. 1k should also be good for 3.3V but if you want the LED to be very bright, go with 100 ohms. 1k ohm should also be good when using 12 V (need to chSck this).
 
 ==== Pull Up / Pull Down Resistors ====
