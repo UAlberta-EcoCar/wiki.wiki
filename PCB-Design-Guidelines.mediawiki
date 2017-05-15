@@ -41,7 +41,7 @@ In general, use 10k ohm resistors for pull down resistors. 1k ohm can also be us
 ==== MOSFET Gate ====
 The resistors placed on a MOSFET gate depend on what switching characteristics you want it to have. The following are standard values commonly used when using a MOSFET as a switch.
 ===== N-MOS =====
-[[images/n_mosfet_resistors.png]]
+[[images/n_mosfet_resistors.PNG]]
 10k pull down, 100 gate current limit
 ===== P-MOS =====
 (insert circuit diagram)
