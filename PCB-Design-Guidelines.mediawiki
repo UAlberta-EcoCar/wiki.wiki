@@ -4,7 +4,9 @@ The goal of this page is to document basic design guide lines and tips that we h
 = Resources =
 https://learn.sparkfun.com/tutorials/tags/eagle
 
-= Design Guide Lines =
+= Design Guidelines =
+== Schematic Guidelines ==
+
 == Ground Plain ==
 Having a [https://en.wikipedia.org/wiki/Ground_plane ground plane] on one side of the board is highly recommended to reduce EMI. It also makes routing significantly easier. Note to Reegan: read this [http://www.ti.com/lit/an/szza009/szza009.pdf document] and add more tips later.
 == Decoupling Caps ==
