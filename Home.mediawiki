@@ -5,8 +5,8 @@
 
 == System Operation: ==
 === Fuel Cell System ===
-[https://github.com/UAlberta-EcoCar/wiki/wiki/Blank-Page Air Starve] <br>
-[https://github.com/UAlberta-EcoCar/wiki/wiki/Blank-Page Conditioning] <br>
+[https://github.com/UAlberta-EcoCar/wiki/wiki/Air-Starves Air Starve] <br>
+[https://github.com/UAlberta-EcoCar/wiki/wiki/Fuel-Cell-Conditioning Conditioning] <br>
 [https://github.com/UAlberta-EcoCar/wiki/wiki/Blank-Page Warm Up] <br>
 == Design Documentation: ==
 === Fuel Cell System: ===
