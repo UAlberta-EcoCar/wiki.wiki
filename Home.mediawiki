@@ -1,8 +1,12 @@
 = Welcome to our Wiki! =
+This page is for documenting testing, design and development of EcoCar's vehicles. 
+
+For writing pages, we suggest "MediaWiki" edit mode, since this automatically generates a table of contents. Information on the syntax can be found at https://en.wikipedia.org/wiki/Help:Wiki_markup
 
 == Guidelines, Tutorials, and Resources: ==
 [https://github.com/UAlberta-EcoCar/wiki/wiki/PCB-Design-Guidelines PCB Design]<br>
-[https://github.com/UAlberta-EcoCar/wiki/wiki/Fuel-Cell-Stack-Efficiency Fuel Cell Stack Efficiency]
+[https://github.com/UAlberta-EcoCar/wiki/wiki/Fuel-Cell-Stack-Efficiency Fuel Cell Stack Efficiency]<br>
+[https://github.com/UAlberta-EcoCar/wiki/wiki/Fuel-Cell-System-Efficiency Fuel Cell System Efficiency]<br>
 
 == System Operation: ==
 === Fuel Cell System ===
@@ -24,7 +28,7 @@
 [https://github.com/UAlberta-EcoCar/wiki/wiki/Blank-Page Motor Controller] <br>
 
 === Auxiliary Systems ===
-[https://github.com/UAlberta-EcoCar/wiki/wiki/Blank-Page Aux Board] <br>
+[https://github.com/UAlberta-EcoCar/wiki/wiki/Aux-Board Aux Board] <br>
 [https://github.com/UAlberta-EcoCar/wiki/wiki/Blank-Page Horn] <br>
 [https://github.com/UAlberta-EcoCar/wiki/wiki/Blank-Page Windshield Wiper] <br>
 [https://github.com/UAlberta-EcoCar/wiki/wiki/Blank-Page Phone App] <br>

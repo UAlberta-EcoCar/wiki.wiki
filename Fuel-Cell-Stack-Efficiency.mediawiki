@@ -1,0 +1,126 @@
+== Theoretical Aspects of Fuel Cell Efficiency ==
+This section borrows heavily from two sources:   
+"The worlds most fuel efficient vehicle" By Santin Et. Al, 2007  
+"Fuel Cell Systems Explained- 2nd Edition" By Larminie and Dicks, 2003
+
+=== Fuel Cell Efficiency: Definition === 
+From Santin Et. Al
+
+<blockquote>
+The cell efficiency is defined as the ratio between energy input and useful energy output. In the case of a fuel cell, it is also the ratio between cell output voltage and the theoretical cell potential [since electrons, ie current is conserved].  
+The theoretical cell potential is 1.254V, which corresponds to the LHV of hydrogen (see Section 1.2.3) completely converted into electrical potential. Thus, cell voltage provides a direct image of cell efficiency (Figure 10-6).
+</blockquote>   
+
+IE we commonly define fuel cell efficiency as eff = FC.Voltage/1.254 Volts * 100%.   
+Cell voltage is also commonly referred to as cell potential.   
+For a more detailed explanation, including how/why 1.254 Volts is the theoretical potential, consult "Fuel Cell Systems Explained - 2nd Ed." Chapter 2, titled "Efficiency and Open Circuit Voltage".
+
+=== Fuel Cell Polarization Curve ===
+[[images/FC_Polarization_curve.png]] <br>
+
+Because of the relevance of cell voltage, Fuel Cell performance is usually represented in the form of a "Voltage vs. Current" curve, which is known as a polarization curve. As more current is drawn from a cell, the voltage (ie efficiency) of the cell decreases. The cause of these irreversibilities are categorised as Activation losses, Ohmic (resistance) losses, and Concentration losses. From Santin Et. Al:
+<blockquote>
+• The activation polarization loss can be attributed to the difference in voltage from the equilibrium that is needed to get the electrochemical reaction going. This loss is associated with sluggish electrode kinetics. <br>
+ 
+
+• Ohmic losses stem from resistance to the ion flow through the MEA and resistance to the electron flow through the stack's electrically conductive components. These resistance losses are proportional to current density.  <br>
+
+• Concentration polarization losses occur when a reactant (hydrogen or oxygen) is more rapidly consumed than supplied.
+</blockquote> 
+The characteristics of polarization curves are covered in detail in Larminie & Dicks, Ch. 3 "Operational Fuel Cell Voltages" 
+
+=== Minimising losses: ===
+In order to maximise efficiency, we typically run the stack at low currents (relative to its maximum), thus concentration losses aren't particularly relevant. Activation losses can be minimised as follows (Larminie & Dicks 3.4.3):
+
+* Raising the cell temperature. This fully explains the different shape of the voltage/current density graphs of low- and high-temperature fuel cells illustrated in [3.5]
+
+* Using more effective catalysts. The effect of different metals in the electrode is shown clearly by the figures in Table 3.1.  
+* Increasing the roughness of the electrodes. This increases the real surface area of each nominal 1 cm2, and this increases i0.  
+* Increasing reactant concentration, for example, using pure O2 instead of air. This works because the catalyst sites are more effectively occupied by reactants. (As we have seen in Chapter 2, this also increases the reversible open circuit voltage.)  
+* Increasing the pressure. This is also presumed to work by increasing catalyst site occupancy. (This also increases the reversible open circuit voltage, and so brings a ‘double benefit’.)  
+
+Ohmic Losses can be minimised by (Larminie & Dicks 3.6)
+* The use of electrodes with the highest possible conductivity. 
+* Good design and use of appropriate materials for the bipolar plates or cell interconnects. 
+* Making the electrolyte as thin as possible. However, this is often difficult, as the electrolyte sometimes needs to be fairly thick as it is the support onto which the electrodes are built, or it needs to be wide enough to allow a circulating flow of electrolyte. In any case, it must certainly be thick enough to prevent any shorting of one electrode to another through the electrolyte, which implies a certain level of physical robustness.  
+
+== Practical Considerations to minimise Activation and Ohmic Losses ==
+Since many of the parameters listed above are beyond our control when we use a pre-made stack, the methods of reducing activation and ohmic losses are more limited. 
+
+The practical considerations for minimising activation losses so far include:  
+* Use air starves to minimise the accumulation of oxide layers on the catalyst (see [[Air-Starves]])  
+* Protect the catalyst against contamination (See "Contamination")  
+* Ensure proper humidification, too much moisture can result in "flooding" which reduces available reaction sites (see "stack humidification")  
+
+
+Practical method employed to minimise Ohmic losses:  
+* proper humidification of the stack, too little moisture increases the ohmic losses due to poor ion transport (see "Stack humidification")
+
+== Stack Contamination == 
+The Ballard 1020 ACS is at a disadvantage when it comes to contamination. To quote a conversation with PEM expert Dr. Janusz Blaszczyk:
+: "1020ACS is still an Open Cathode configuration (cooling and reaction air together), which in automotive application on the roads  makes it possible for all contaminants from the road surface and vehicles passing by to contaminate the cathode - diesel, unburned sooth, SOx, COx, NOx, leaked oil/antifreeze/gearbox fluid etc.,  - all of this stuff tends to stick to the cathode catalyst and poison it."
+
+This risk in manageable in a competition setting, where the total hours on the road is minimal, however care should be taken during testing. No tests of the parkade air have been conducted, thus the S02 concentration is unknown, due care should thus be taken, and the stacks should be stored in a clean environment (ie projects room) and tested in clean environment whenever possible. 
+
+
+This section below is from Ballard MAN5100192-0F (Found via google search, no non-disclosure for this doc.)
+<blockquote>
+[[images/FC_table_4.png]] <br>
+Operating with contaminant levels below those specified in Table 4 will guarantee stack performance over the full product lifetime. Exposure to higher contaminant levels is possible, but will generally result in some performance drop; this performance loss may or may not be recoverable.
+
+If the operating environment is expected to be very dusty, filtration of the oxidant air may be required. For most applications, pollution-based lifetime performance degradation will not be significant, so chemical filtration should not be required. In general, the worst case pollutants are Sulphur-containing compounds such as SO2 or H2S; these can cause irreversible damage to the cell. NOx are commonly-occurring pollutants that can also cause significant performance degradation; however, testing has shown that NOx contamination is reversible. Figure 19 shows the results of testing at various concentrations of SO2 and NO over a 4- hour, 65A steady state run. In this testing, the voltage loss caused by NO contamination was fully recoverable, while the SO2 contamination was non-recoverable.
+
+[[images/FC_Figure_19.png]] <br>
+
+Note that for longer-term exposures to airborne contaminants (>>4 hours), the degradation rate is not expected to be linear. The voltage loss caused by a given concentration of contaminant will reach a lower limit. Figure 20 shows the expected voltage loss, based on modeling, for 300-hour steady-state exposures to various concentrations of SO2...
+[[images/FC_FIGURE_20.png]] <br>
+Similarly to chemical contaminants, operating at particulate contamination levels below those specified in Table 4 will guarantee stack performance over the full product lifetime. However, testing has demonstrated that the Mk1020 ACS stack is quite robust to particulate contamination.
+Particulates smaller than 5μm or larger than 30μm are unlikely to impact stack performance, so any filtration should focus on particle sizes from 5-30μm. Smaller particulate sizes appear to pass through the stack without falling out of suspension. Larger particulate sizes drop out of suspension before entering the stack.
+Particulate contamination at a concentration of up to 90mg/m can be expected to result in a performance loss of only ~3% at 65A over a 1500 hour lifetime. This is based on an observed experimental performance loss of ~20 mV/cell (3%) at 65.3 A after 120 hours of particulate exposure at a concentration of 1 mg/m . Voltage loss due to particulate contamination becomes worse at higher currents.
+</blockquote>
+
+== Stack Humidification ==
+Optimal PEM humidification is possibly the single most challenging aspect for PEM FC users. A bit of PEMFC history highlights this issue:
+<blockquote>
+The early versions of the PEMFC, as used in the NASA Gemini spacecraft, had a
+lifetime of only about 500 h, but that was sufficient for those limited early missions. The development program continued with the incorporation of a new polymer membrane in 1967 called Nafion, a registered trademark of Dupont. This type of membrane, outlined in Section 4.2, became standard for the PEMFC, as it still is today.
+However, the problem of water management in the electrolyte, which we consider in some detail in Section 4.4 below, was judged too difficult to manage reliably, and for the Apollo vehicles, NASA selected the ‘rival’ alkaline fuel cell (Warshay, 1990)
+</blockquote>
+
+To understand the depth of the issue of humidification, the reader is highly encouraged to read the excellent section of "Fuel Cell Systems Explained" Section 4.2 " How the Polymer Electrolyte Works" and Section 4.4.1 "Water Management in the PEMFC- Overview" and Section 4.4.6 "External humidification – methods". 
+
+Fuel cell companies such as Ballard and Horizon keep their methods of humidification proprietary, but analysis of Section 4.4.6 couple with our experience indicates Horizon Fuel Cells are likely humidified using the "Direct" method, which humidifies the electrolyte directly using wicks and a water reservoir. The Ballard is "Self humidifying" which likely means it uses the humidity of outlet gases to humidify the inlet gases as a means of re-distributing moisture, as described on page 89 of 4.4.6. 
+
+=== Humidification of Ballard 1020 ACS === 
+The Ballard 1020 ACS is an open cathode design. It is designed to run with un-humidified inlet hydrogen, and variable humidity inlet air. The basic premise of operation is that water naturally forms on the Cathode (Air) side due to the reaction, and water molecules are also dragged to the cathode by electro-osmotic drag (as described in sect. 4.4.1). Due to these processes, a water concentration gradient exists across the electrolyte. Due to this gradient water diffuses back to the Anode, thus the humidity of the Cathode is what determines the humidity of the Anode.
+
+The amount of water produced is proportional to the stack current, thus the stack must remove more water at higher currents to maintain a constant humidity level at the Cathode. How does the 1020 ACS achieve this? It controls the amount of water/ humidity of the cathode by specifying the stack temperature, which in turn determines the rate of water evaporation. At higher currents, the stack is maintained at a higher temperature in order to evaporate the extra water produced. 
+
+Thus, if the stack is too warm or cool relative to its "Optimum temperature", the membrane will become to moist or dry, and the performance of the stack will decrease . Ballard reported this in MAN5100192 (found online, not non-disclosure doc)
+<blockquote>
+[[images/FC_Figure_7.png]] <br>
+
+As general guidance, the stack should be operated as close to Topt as possible, and no more than 5-10°C above or below Topt for any significant period of time. Operation above 75°C can lead to stack damage.
+
+Note that it can take several minutes to reach steady-state performance once the stack temperature is changed. The equations above may not apply after either very short or very long run times. For example, stack voltage is normally better than expected while the stack is cold during startup. Also, worse performance than expected can occur during long runs:
+ 
+* Operating above Topt will lead to stack dehydration, causing stack performance to gradually drop over time [ due to increased ohmic losses] . This may also reduce stack life, because the higher temperature will accelerate development of leaks. For example, operating the stack at 75°C instead of the recommended 60°C at 51.7 A will reduce stack lifetime by about 50%.
+* Operating below Topt may lead to liquid water accumulation in the anode flow-fields (‘flooding’), and resulting cell voltage instability [ and increased activation losses]. The flooded cells may also have areas of anode fuel starvation, resulting in cell damage and non-reversible performance loss. Extreme fuel starvation causes cell voltage reversal, which can lead to significant stack damage. Obviously, during certain operating states such as during cold start-up and following a large load increase, the stack will be operating below optimum temperature. To minimize the risk of fuel starvation, the stack should not be operated more than 1000 Amp-seconds per °C below Topt. Testing has shown that, for steady state operation, no cell instability will occur until approximately 150,000Amp-seconds below Topt (independent of number of °C below Topt); however, for operation that is expected to include significant power transients or sub-freezing operation, the former value of 1000 Amp-seconds per °C below Topt is more conservative.
+</blockquote>
+
+=== Controlling temperature distribution & EcoBee's Approach ===
+From the above, we can see that temperature control of a 1020ACS is very important to it's efficiency and longevity. However, 1020ACS stacks as they come naturally have a temperature distribution. The edges tend to be cooler, while the core becomes warmer.
+Here's some illustrations of this from MAN5100192-0F (Found via google search, no non-disclosure for this doc.)
+[[images/FC_Figure_9.png]] <br>
+The natural question is would we be able to build a system that could take advantage of the efficiency gains from even temperature distribution, without wasting the extra energy on fans and other auxiliaries? Apparently, yes. The EcoBee's team in Germany built a system that recirculates warm, humid air from the back of the stack to the front to heat and humidify the edges. They reported a 5% increase in system efficiency. However, they didn't have any supercaps and weren't able to make it up the hill at SEME 2016 ;) 
+
+[[images/FC_ecobee_poster_top.jpg]] <br>
+[[images/FC_ecobee_poster_bottom.jpg]] <br>
+[[images/FC_EcoBee_system.jpg]] <br>
+=== Humidification Controls Future Work ===
+
+One thing to note, is the Ballard manual is written for a different application than EcoCar is doing. The Ballard 1020 manual seems to be designed for primarily "steady" operations such as supplying backup power, with occasional transients such as a motor starting up. Conversely EcoCar's application is highly dynamic, with the system cycling between different power output levels over just a few minutes. Thus, the "T.Opt" may not be optimal strategy of temperature control for a 1020 ACS in automotive application. 
+
+For example, according to 10.2.6 of Santin. Et. Al, it seems like Pac Car II used insulating blankets to hold the stack at it's optimum temperature to produce ~ 200W, and tried to only produce power at this point. An area of further research is thus to explore different cooling strategies, that might take advantage of the dynamic nature of the system to minimise fan power without dehydrating the stack. Could we leave the stack at a constant temperature the whole race, or would this dehydrate it? What would happen if we turned off the fans completely between "power" phases like Pac Car II did? 
+
+With the help of data logs from races, the load bank can be used to simulate this dynamic behaviour and test different cooling strategies. 
