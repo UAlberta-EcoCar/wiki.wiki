@@ -1,8 +1,10 @@
 = Welcome to our Wiki! =
 
 == Guidelines, Tutorials, and Resources: ==
+=== Electrical Design ===
 [https://github.com/UAlberta-EcoCar/wiki/wiki/PCB-Design-Guidelines PCB Design]
-
+=== Fuel Cell System ===
+[https://github.com/UAlberta-EcoCar/wiki/wiki/Blank-Page Fuel Cell Theory]
 == System Operation: ==
 === Fuel Cell System ===
 [https://github.com/UAlberta-EcoCar/wiki/wiki/Air-Starves Air Starve] <br>
