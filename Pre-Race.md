@@ -1,1 +1,3 @@
-Pre Race
+The day of a race, complete an Air starve in the morning. Ensure system is leak free, and run the stack for a few minutes to ensure it's performing as expected.
+
+Before the start of each race event, the stack should be pre-heated to approximately 30 deg. C. In order to avoid connecting and disconnecting the motors on the start line, a small "treadmill" or dyno to run the car on near the start line, or a "Pre-heat mode" that utilizes the start-up resistors to warm up the stack should be developed. 
