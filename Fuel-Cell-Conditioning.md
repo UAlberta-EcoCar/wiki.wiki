@@ -5,6 +5,6 @@ Current predictions estimate that at storage conditions below about 5% RH, start
 The best strategy investigated to date for starting up a stack that has been stored under extremely dry conditions is to pull maximum load as early as possible in the startup (down to a voltage of 300-400mV/cell). This high load/low voltage operation will produce the maximum amount of water in the fuel cell to re-hydrate the membrane.
 
 
-The rate at which a stack would lose it's conditioning is suspected to be dependent on the air conditioning of the storage area, and the length of time the stack is store. The conditioning ie hydration of the membrane seems to last several weeks, thus it's affects are most evident after long periods of dis-use (4 months +). Storing in a conditioned space is recommended.
+The rate at which a stack would lose it's conditioning is suspected to be dependent on the air conditioning of the storage area, and the length of time the stack is store. The conditioning ie hydration of the membrane seems to last several weeks, thus it's affects are most evident after long periods of dis-use (4 months +). Storing in a conditioned (cool and humidified) space is recommended.
 
 Although the above article says ~ 3 mins, the current draw of the load bank will not be as much as suggested above. No rigorous testing was conducted, but running the fuel cell at 15 - 30 Amps for 1~2 hours and then completing an air starve has resulted in near optimal performance. 
