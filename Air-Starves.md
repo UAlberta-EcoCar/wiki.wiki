@@ -6,7 +6,7 @@ A detailed treatment of Air starve theory can be found in section 8.6 of Ballard
 
 # Length of Air Starve #
 
-The basic idea of an air starve is to cut off air from the stack, and then draw as much current as possible, pulling the stack down to <0.08 V/Cell for an extended period. Ballard MAN5100319 recommends drawing 15 Amps at ~ 0 V/cell, however the procedure described in the manual is with the use of power electronics, since the power resistors can only draw small amounts at current at low voltages (I=V/R), it was found that a longer air starve (~ 1-2 minutes) obtained a demonstrably better result than 15-20 seconds.
+The basic idea of an air starve is to cut off air from the stack, and then draw as much current as possible, pulling the stack down to <0.08 V/Cell for an extended period. Ballard MAN5100319 recommends drawing 15 Amps at ~ 0 V/cell, however the procedure described in the manual is for a different slightly scenario (power electronics and unrestricted air flow). Since the power resistors can only draw small amounts at current at low voltages (I=V/R), it was found that a longer air starve (~ 1-2 minutes) coupled with restricted airflow obtained a demonstrably better result than 15-20 seconds.
 
 # Procedure # 
 1. Connect load-bank (power resistors or power electronics) to fuel cell
