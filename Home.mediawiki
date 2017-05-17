@@ -9,7 +9,7 @@
 [https://github.com/UAlberta-EcoCar/wiki/wiki/Fuel-Cell-Conditioning Conditioning] <br>
 [https://github.com/UAlberta-EcoCar/wiki/wiki/Pre-Race Pre-Race Procedure] <br>
 == Design Documentation: ==
-=== Fuel Cell System: ===
+=== Drive System: ===
 [https://github.com/UAlberta-EcoCar/wiki/wiki/FC-System-Overview System Overview] <br>
 [https://github.com/UAlberta-EcoCar/wiki/wiki/Blank-Page Power Diagram] <br>
 [https://github.com/UAlberta-EcoCar/wiki/wiki/Blank-Page Relay Board] <br>
@@ -21,7 +21,7 @@
 
 == Motor Controller (Future) ==
 
-== Auxiliary Systems ==
+=== Auxiliary Systems ===
 [https://github.com/UAlberta-EcoCar/wiki/wiki/Blank-Page Aux Board] <br>
 [https://github.com/UAlberta-EcoCar/wiki/wiki/Blank-Page Horn] <br>
 [https://github.com/UAlberta-EcoCar/wiki/wiki/Blank-Page Windshield Wiper] <br>
