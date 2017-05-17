@@ -7,7 +7,7 @@
 [https://github.com/UAlberta-EcoCar/wiki/wiki/Blank-Page Fuel Cell Theory]
 == System Operation: ==
 === Fuel Cell System ===
-[https://github.com/UAlberta-EcoCar/wiki/wiki/Air-Starves Air Starve] <br>
+[https://github.com/UAlberta-EcoCar/wiki/wiki/Air-Starves Air Starve Procedure] <br>
 [https://github.com/UAlberta-EcoCar/wiki/wiki/Fuel-Cell-Conditioning Conditioning] <br>
 [https://github.com/UAlberta-EcoCar/wiki/wiki/Pre-Race Pre-Race Procedure] <br>
 == Design Documentation: ==
