@@ -3,8 +3,7 @@
 == Guidelines, Tutorials, and Resources: ==
 === Electrical Design ===
 [https://github.com/UAlberta-EcoCar/wiki/wiki/PCB-Design-Guidelines PCB Design]
-=== Fuel Cell System ===
-[https://github.com/UAlberta-EcoCar/wiki/wiki/Blank-Page Fuel Cell Theory]
+[https://github.com/UAlberta-EcoCar/wiki/wiki/Fuel-Cell-Efficiency Fuel Cell Efficiency]
 == System Operation: ==
 === Fuel Cell System ===
 [https://github.com/UAlberta-EcoCar/wiki/wiki/Air-Starves Air Starve Procedure] <br>
