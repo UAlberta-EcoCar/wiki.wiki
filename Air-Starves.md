@@ -1,3 +1,4 @@
+![Test](https://github.com/UAlberta-EcoCar/wiki/wiki/images/led_resistors.png)  
 
 #  Introduction #
 Air starves are a method of reversing some efficiency loss due to oxide build-up on the catalyst layer. 

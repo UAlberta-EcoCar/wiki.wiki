@@ -2,15 +2,13 @@
 
 == Guidelines, Tutorials, and Resources: ==
 [https://github.com/UAlberta-EcoCar/wiki/wiki/PCB-Design-Guidelines PCB Design]<br>
-[https://github.com/UAlberta-EcoCar/wiki/wiki/Fuel-Cell-Efficiency Fuel Cell Efficiency]
+[https://github.com/UAlberta-EcoCar/wiki/wiki/Fuel-Cell-Stack-Efficiency Fuel Cell Stack Efficiency]
 
 == System Operation: ==
 === Fuel Cell System ===
 [https://github.com/UAlberta-EcoCar/wiki/wiki/Air-Starves Air Starve Procedure] <br>
 [https://github.com/UAlberta-EcoCar/wiki/wiki/Fuel-Cell-Conditioning Conditioning Procedure] <br>
 [https://github.com/UAlberta-EcoCar/wiki/wiki/Pre-Race Pre-Race Procedure] <br>
-[https://github.com/UAlberta-EcoCar/wiki/wiki/Contamination Contamination] <br>
-[https://github.com/UAlberta-EcoCar/wiki/wiki/Stack-Humidification Stack Humidification <br>
 
 == Design Documentation: ==
 === Drive System: ===
