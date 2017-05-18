@@ -78,4 +78,21 @@ Similarly to chemical contaminants, operating at particulate contamination level
 Particulates smaller than 5μm or larger than 30μm are unlikely to impact stack performance, so any filtration should focus on particle sizes from 5-30μm. Smaller particulate sizes appear to pass through the stack without falling out of suspension. Larger particulate sizes drop out of suspension before entering the stack.
 Particulate contamination at a concentration of up to 90mg/m can be expected to result in a performance loss of only ~3% at 65A over a 1500 hour lifetime. This is based on an observed experimental performance loss of ~20 mV/cell (3%) at 65.3 A after 120 hours of particulate exposure at a concentration of 1 mg/m . Voltage loss due to particulate contamination becomes worse at higher currents.
 </blockquote>
+
 == Stack Humidification ==
+Optimal PEM humidification is possibly the single most challenging aspect for PEM FC users. A bit of PEMFC history highlights this issue:
+<blockquote>
+The early versions of the PEMFC, as used in the NASA Gemini spacecraft, had a
+lifetime of only about 500 h, but that was sufficient for those limited early missions. The development program continued with the incorporation of a new polymer membrane in 1967 called Nafion, a registered trademark of Dupont. This type of membrane, outlined in Section 4.2, became standard for the PEMFC, as it still is today.
+However, the problem of water management in the electrolyte, which we consider in some detail in Section 4.4 below, was judged too difficult to manage reliably, and for the Apollo vehicles, NASA selected the ‘rival’ alkaline fuel cell (Warshay, 1990)
+</blockquote>
+
+To understand the depth of the issue of humidification, the reader is highly encouraged to read the excellent section of "Fuel Cell Systems Explained" Section 4.2 " How the Polymer Electrolyte Works" and Section 4.4.1 "Water Management in the PEMFC- Overview" and Section 4.4.6 "External humidification – methods". 
+
+Fuel cell companies such as Ballard and Horizon keep their methods of humidification proprietary, but analysis of Section 4.4.6 couple with our experience indicates the Horizon is likely humidified using the "Direct" method, which humidifies the electrolyte directly using wicks and a water reservoir, while the Ballard is "Self humidifying" which likely means it uses the humidity of outlet gases to humidify the inlet gases as a means of re-distributing moisture, as described on page 89 of 4.4.6. 
+
+=== Humidification of Ballard 1020 ACS === 
+The Ballard 1020 ACS is an open cathode design. It is designed to run with un-humidified inlet hydrogen, and variable humidity inlet air. The basic premise of operation, is that water naturally forms on the Cathode (Air) side, and are also dragged to the cathode by electro-osmotic drag (as described in sect. 4.4.1). Due to these processes, a water concentration gradient exists across the electrolyte, that would cause water to diffuse back to the Anode. But, the stack produces more water at higher current densities, thus more water is being produced, thus the stack must remove more water at higher currents. How does it achieve this? It controls the amount of water/ humidity of the cathode by specifying the stack temperature, which in turn determines the rate of water evaporation. 
+
+Thus, if the stack is too warm or cool relative to its "Optimum temperature", then the membrane will become to moist or dry, and the performance of the stack will decrease.
+
