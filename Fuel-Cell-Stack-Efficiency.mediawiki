@@ -48,7 +48,7 @@ Ohmic Losses can be minimised by (Larminie & Dicks 3.6)
 Since many of the parameters listed above are beyond our control when we use a pre-made stack, the methods of reducing activation and ohmic losses are more limited. 
 
 The practical considerations for minimising activation losses are as follows:  
-* Use air starves to minimise the accumulation of oxide layers on the catalyst (see "Air starve procedure")  
+* Use air starves to minimise the accumulation of oxide layers on the catalyst (see [[Air-Starves]])  
 * Protect the catalyst against contamination (See "Contamination")  
 * Ensure proper humidification, too much moisture can result in "flooding" which reduces available reaction sites (see "stack humidification")  
 
