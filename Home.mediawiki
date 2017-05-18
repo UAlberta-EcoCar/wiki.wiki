@@ -2,7 +2,7 @@
 
 == Guidelines, Tutorials, and Resources: ==
 [https://github.com/UAlberta-EcoCar/wiki/wiki/PCB-Design-Guidelines PCB Design]<br>
-[https://github.com/UAlberta-EcoCar/wiki/wiki/Fuel-Cell-Efficiency Fuel Cell Efficiency]
+[https://github.com/UAlberta-EcoCar/wiki/wiki/Fuel-Cell-Stack-Efficiency Fuel Cell Stack Efficiency]
 
 == System Operation: ==
 === Fuel Cell System ===
