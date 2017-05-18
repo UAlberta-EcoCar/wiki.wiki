@@ -5,12 +5,13 @@ This section borrows heavily from two sources:
 
 ## Fuel Cell Efficiency: Definition
 From Santin Et. Al
-> The cell efficiency is defined as the ratio between energy input and useful energy output. In case of a fuel cell, it is also the ratio between cell output voltage theoretical cell potential [ since electrons, ie current is conserved].  
-The theoretical cell potential is 1.254V, which corresponds to the LHV of (see Section 1.2.3) completely converted into electrical potentiaL Thus voltage provides a direct image of cell efficiency (Figure 10-6).
-IE we commonly define fuel cell efficiency as eff = FC.Voltage/1.254 Volts * 100%
-Cell voltage is commonly referred to as Cell potential.
+> The cell efficiency is defined as the ratio between energy input and useful energy output. In the case of a fuel cell, it is also the ratio between cell output voltage and the theoretical cell potential [since electrons, ie current is conserved].  
+The theoretical cell potential is 1.254V, which corresponds to the LHV of hydrogen (see Section 1.2.3) completely converted into electrical potential. Thus, cell voltage provides a direct image of cell efficiency (Figure 10-6).   
 
-For a more detailed explanation, including how/why 1.254 Volts is the theoretical potential  "Fuel Cell Systems Explained - 2nd Ed." Chapter 2, titled "Efficiency and Open Circuit Voltage".
+IE we commonly define fuel cell efficiency as eff = FC.Voltage/1.254 Volts * 100%.   
+Cell voltage is also commonly referred to as cell potential.   
+   
+For a more detailed explanation, including how/why 1.254 Volts is the theoretical potential, consult "Fuel Cell Systems Explained - 2nd Ed." Chapter 2, titled "Efficiency and Open Circuit Voltage".
 
 ## Fuel Cell Polarization Curve
 Because of the relevance of cell voltage, Fuel Cell performance is usually represented in the form of a "Voltage vs. Current" curve, which is known as a polarization curve. As more current is drawn from a cell, the voltage (ie efficiency) of the cell decreases. The cause of these irreversibilities are categorised as Activation losses, Ohmic (resistance) losses, and Concentration losses. From From Santin Et. Al:
