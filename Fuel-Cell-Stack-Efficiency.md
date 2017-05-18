@@ -48,3 +48,7 @@ The practical considerations for minimising activation losses are as follows:
 
 Ohmic losses are minimised by:  
 • proper humidification of the stack, too little moisture increases the ohmic losses due to poor ion transport (see "Stack humidification")
+
+# Stack Contamination
+
+# Stack Humidification
