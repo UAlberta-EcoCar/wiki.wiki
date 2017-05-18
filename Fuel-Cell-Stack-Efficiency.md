@@ -1,6 +1,6 @@
 # Theoretical Aspects of Fuel Cell Efficiency
-This section borrows heavily from two sources: 
-"THE WORLD'S MOST FUEL EFFICIENT VEHICLE: DESIGN AND DEVELOPMENT OF PAC CAR II" By Santin Et. Al, 2007
+This section borrows heavily from two sources:   
+"The worlds most fuel efficient vehicle" By Santin Et. Al, 2007  
 "Fuel Cell Systems Explained- 2nd Edition" By Larminie and Dicks, 2003
 
 ## Fuel Cell Efficiency: Definition
@@ -38,15 +38,12 @@ electrolyte sometimes needs to be fairly thick as it is the support onto which t
 
 ## Practical Considerations to minimise Activation and Ohmic Losses
 Since many of the parameters listed above are beyond our control when we use a pre-made stack, the methods of reducing activation and ohmic losses are more limited. 
-The practical considerations for minimising activation losses are as follows:
+     
+The practical considerations for minimising activation losses are as follows:  
 • Use air starves to minimise the accumulation of oxide layers on the catalyst (see "Air starve procedure")  
 • Protect the catalyst against contamination (See "Contamination")  
 • Ensure proper humidification, too much moisture can result in "flooding" which reduces available reaction sites (see "stack humidification")  
 
 
- Ohmic losses are minimised by
-• 
-
-
-
-
+Ohmic losses are minimised by:  
+• proper humidification of the stack, too little moisture increases the ohmic losses due to poor ion transport (see "Stack humidification")
