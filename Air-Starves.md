@@ -1,8 +1,9 @@
-![Test](https://github.com/UAlberta-EcoCar/wiki/wiki/images/led_resistors.png)  
+![Test data](https://github.com/UAlberta-EcoCar/wiki/wiki/images/FC_Ballard_1020_pol_curves.png)  
+This photo shows the performance of our 46 cell Ballard 1020ACS. June 7 2016 was the last day of testing in Edmonton before the stacked was shipped to London for SEME. July 1 shows the reduced performance of the stack when it arrived (due to oxide accumulation), however an air starve later that day restored the performance completely. All of the above data can be found in the FC data logs folders.
 
 #  Introduction #
 Air starves are a method of reversing some efficiency loss due to oxide build-up on the catalyst layer. 
-A detailed treatment of Air starve theory can be found in section 8.6 of Ballard MAN5100319, the reader is encouraged to read this before continuing. The result of this theory is that while a fuel starvation can cause rapid, irreparable damage to the stack by (See Section 7.7 of Ballard MAN5100319),  the stack cannot be damaged by "Over air-starving" (however watch out that the stack temperature doesn't become excessive). Air starves are especially useful/effective when the stack has been in storage/un-used for many days. Generally, air starves might be completed every 1-2 days during periods of testing, and before each race (when possible) at competition. This section will outline a basic procedure for an air starve using power resistors (the load bank).
+A detailed treatment of Air starve theory can be found in section 8.6 of Ballard MAN5100319, the reader is encouraged to read this before continuing. The result of this theory is that while a fuel starvation can cause rapid, irreparable damage to the stack by (See Section 7.7 of Ballard MAN5100319),  the stack cannot be damaged by "over air-starving" (however watch out that the stack temperature doesn't become excessive ie 70 deg c). Air starves are especially useful/effective when the stack has been in storage/un-used for many days. Generally, air starves might be completed every 1-2 days during periods of testing, and before each race (when possible) at competition. This section will outline a basic procedure for an air starve using power resistors (the load bank).
 
 
 # Length of Air Starve #
