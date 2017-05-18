@@ -47,15 +47,35 @@ Ohmic Losses can be minimised by (Larminie & Dicks 3.6)
 == Practical Considerations to minimise Activation and Ohmic Losses ==
 Since many of the parameters listed above are beyond our control when we use a pre-made stack, the methods of reducing activation and ohmic losses are more limited. 
 
-The practical considerations for minimising activation losses are as follows:  
+The practical considerations for minimising activation losses so far include:  
 * Use air starves to minimise the accumulation of oxide layers on the catalyst (see [[Air-Starves]])  
 * Protect the catalyst against contamination (See "Contamination")  
 * Ensure proper humidification, too much moisture can result in "flooding" which reduces available reaction sites (see "stack humidification")  
 
 
-Ohmic losses are minimised by:  
+Practical method employed to minimise Ohmic losses:  
 * proper humidification of the stack, too little moisture increases the ohmic losses due to poor ion transport (see "Stack humidification")
 
 == Stack Contamination == 
+The Ballard 1020 ACS is at a disadvantage when it comes to contamination. To quote a conversation with PEM expert Dr. Janusz Blaszczyk:
+: "1020ACS is still an Open Cathode configuration (cooling and reaction air together), which in automotive application on the roads  makes it possible for all contaminants from the road surface and vehicles passing by to contaminate the cathode - diesel, unburned sooth, SOx, COx, NOx, leaked oil/antifreeze/gearbox fluid etc.,  - all of this stuff tends to stick to the cathode catalyst and poison it."
 
+This risk in manageable in a competition setting, where the total hours on the road is minimal, however care should be taken during testing. No tests of the parkade air have been conducted, thus the S02 concentration is unknown, due care should thus be taken, and the stacks should be stored in a clean environment (ie projects room) and tested in clean environment whenever possible. 
+
+
+This section below is from Ballard MAN5100192-0F (Found via google search, no non-disclosure for this doc.)
+<blockquote>
+[[images/FC_table_4.png]] <br>
+Operating with contaminant levels below those specified in Table 4 will guarantee stack performance over the full product lifetime. Exposure to higher contaminant levels is possible, but will generally result in some performance drop; this performance loss may or may not be recoverable.
+
+If the operating environment is expected to be very dusty, filtration of the oxidant air may be required. For most applications, pollution-based lifetime performance degradation will not be significant, so chemical filtration should not be required. In general, the worst case pollutants are Sulphur-containing compounds such as SO2 or H2S; these can cause irreversible damage to the cell. NOx are commonly-occurring pollutants that can also cause significant performance degradation; however, testing has shown that NOx contamination is reversible. Figure 19 shows the results of testing at various concentrations of SO2 and NO over a 4- hour, 65A steady state run. In this testing, the voltage loss caused by NO contamination was fully recoverable, while the SO2 contamination was non-recoverable.
+
+[[images/FC_Figure_19.png]] <br>
+
+Note that for longer-term exposures to airborne contaminants (>>4 hours), the degradation rate is not expected to be linear. The voltage loss caused by a given concentration of contaminant will reach a lower limit. Figure 20 shows the expected voltage loss, based on modeling, for 300-hour steady-state exposures to various concentrations of SO2...
+[[images/FC_FIGURE_20.png]] <br>
+Similarly to chemical contaminants, operating at particulate contamination levels below those specified in Table 4 will guarantee stack performance over the full product lifetime. However, testing has demonstrated that the Mk1020 ACS stack is quite robust to particulate contamination.
+Particulates smaller than 5μm or larger than 30μm are unlikely to impact stack performance, so any filtration should focus on particle sizes from 5-30μm. Smaller particulate sizes appear to pass through the stack without falling out of suspension. Larger particulate sizes drop out of suspension before entering the stack.
+Particulate contamination at a concentration of up to 90mg/m can be expected to result in a performance loss of only ~3% at 65A over a 1500 hour lifetime. This is based on an observed experimental performance loss of ~20 mV/cell (3%) at 65.3 A after 120 hours of particulate exposure at a concentration of 1 mg/m . Voltage loss due to particulate contamination becomes worse at higher currents.
+</blockquote>
 == Stack Humidification ==
