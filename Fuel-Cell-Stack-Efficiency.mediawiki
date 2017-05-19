@@ -108,7 +108,16 @@ Note that it can take several minutes to reach steady-state performance once the
 * Operating below Topt may lead to liquid water accumulation in the anode flow-fields (‘flooding’), and resulting cell voltage instability [ and increased activation losses]. The flooded cells may also have areas of anode fuel starvation, resulting in cell damage and non-reversible performance loss. Extreme fuel starvation causes cell voltage reversal, which can lead to significant stack damage. Obviously, during certain operating states such as during cold start-up and following a large load increase, the stack will be operating below optimum temperature. To minimize the risk of fuel starvation, the stack should not be operated more than 1000 Amp-seconds per °C below Topt. Testing has shown that, for steady state operation, no cell instability will occur until approximately 150,000Amp-seconds below Topt (independent of number of °C below Topt); however, for operation that is expected to include significant power transients or sub-freezing operation, the former value of 1000 Amp-seconds per °C below Topt is more conservative.
 </blockquote>
 
-=== Humidification Future Work ===
+=== Controlling temperature distribution & EcoBee's Approach ===
+From the above, we can see that temperature control of a 1020ACS is very important to it's efficiency and longevity. However, 1020ACS stacks as they come naturally have a temperature distribution. The edges tend to be cooler, while the core becomes warmer.
+Here's some illustrations of this from MAN5100192-0F (Found via google search, no non-disclosure for this doc.)
+[[images/FC_Figure_9.png]] <br>
+The natural question is would we be able to build a system that could take advantage of the efficiency gains from even temperature distribution, without wasting the extra energy on fans and other auxiliaries? Apparently, yes. The EcoBee's team in Germany built a system that recirculates warm, humid air from the back of the stack to the front to heat and humidify the edges. They reported a 5% increase in system efficiency. However, they didn't have any supercaps and weren't able to make it up the hill at SEME 2016 ;) 
+
+[[images/FC_ecobee_poster_top.png]] <br>
+[[images/FC_ecobee_poster_bottom.png]] <br>
+[[images/FC_Ecobee_system.png]] <br>
+=== Humidification Controls Future Work ===
 
 One thing to note, is the Ballard manual is written for a different application than EcoCar is doing. The Ballard 1020 manual seems to be designed for primarily "steady" operations such as supplying backup power, with occasional transients such as a motor starting up. Conversely EcoCar's application is highly dynamic, with the system cycling between different power output levels over just a few minutes. Thus, the "T.Opt" may not be optimal strategy of temperature control for a 1020 ACS in automotive application. 
 
