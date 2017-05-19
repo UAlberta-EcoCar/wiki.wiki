@@ -114,9 +114,9 @@ Here's some illustrations of this from MAN5100192-0F (Found via google search, n
 [[images/FC_Figure_9.png]] <br>
 The natural question is would we be able to build a system that could take advantage of the efficiency gains from even temperature distribution, without wasting the extra energy on fans and other auxiliaries? Apparently, yes. The EcoBee's team in Germany built a system that recirculates warm, humid air from the back of the stack to the front to heat and humidify the edges. They reported a 5% increase in system efficiency. However, they didn't have any supercaps and weren't able to make it up the hill at SEME 2016 ;) 
 
-[[images/FC_ecobee_poster_top.png]] <br>
-[[images/FC_ecobee_poster_bottom.png]] <br>
-[[images/FC_Ecobee_system.png]] <br>
+[[images/FC_ecobee_poster_top.jpg]] <br>
+[[images/FC_ecobee_poster_bottom.jpg]] <br>
+[[images/FC_EcoBee_system.jpg]] <br>
 === Humidification Controls Future Work ===
 
 One thing to note, is the Ballard manual is written for a different application than EcoCar is doing. The Ballard 1020 manual seems to be designed for primarily "steady" operations such as supplying backup power, with occasional transients such as a motor starting up. Conversely EcoCar's application is highly dynamic, with the system cycling between different power output levels over just a few minutes. Thus, the "T.Opt" may not be optimal strategy of temperature control for a 1020 ACS in automotive application. 
