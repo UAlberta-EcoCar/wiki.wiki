@@ -1,0 +1,1 @@
+Fuel cell stack efficiency refers to the efficiency of the fuel cell reaction. Fuel cell system efficiency also accounts for the power draw of the necessary FC auxiliaries (ie fans).
