@@ -216,3 +216,6 @@ These are the smallest fuses I could find on Digikey.
 | [https://github.com/UAlberta-EcoCar/Standard-Eagle-Libraries/blob/master/GlassFuseHolder.lbr link] 
 | 5 mm x 20 mm
 |}
+
+== Crystal Oscillator ==
+Use crystal oscillators in the HC49/US package size.
