@@ -1,10 +1,10 @@
 = Introduction =
 The hardest part of engineering is often learning all the abbreviations and acronyms used in different fields. To make this easier, the following list will be compiled and categorized eventually.
 = Fuel Cell =
-FC = Fuel Cell
-FCC = Fuel Cell Controller
-CVM = Cell Voltage Monitoring
-Recirc = Hydrogen Recirculation
+FC = Fuel Cell <br>
+FCC = Fuel Cell Controller <br>
+CVM = Cell Voltage Monitoring <br>
+Recirc = Hydrogen Recirculation <br>
 = Electrical =
 PCB = Printed Circuit Board
 == Components ==
