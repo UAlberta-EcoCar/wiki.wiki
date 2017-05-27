@@ -1,0 +1,7 @@
+= Purpose =
+The MOSFET board allows the fuel cell controller to control 12V outputs. Mainly, the MOSFET board allows the fuel cell controller to turn the hydrogen valves and cooling fans on and off.
+= High Level Diagram =
+= Output Driving Circuit =
+[[images/mosfet-driving-circuit.png]]
+= Pinouts and Ratings =
+= EAGLE PCB Design =
