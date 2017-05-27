@@ -1,0 +1,22 @@
+This will be a ton of work.
+
+= Intro =
+= Overview =
+== Teensy 3.2 ==
+=== Specifications ===
+=== Pinout ===
+== Connections ==
+=== Relay Board ===
+=== MOSFET Board ===
+=== Fuel Cell Power Board ===
+=== Auxiliaries Power Board ===
+=== Hydrogen Sensor Board ===
+=== Motor Controller ===
+=== CVM Board ===
+=== Fuel Cell Enclosure ===
+=== Summary Table ===
+== DS3231 RTC ==
+== SHT31 Temperature and Humidity Sensor ==
+== Sparkfun OpenLog ==
+== Sparkfun Bluetooth Mate ==
+== FTDI Port ==
