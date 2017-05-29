@@ -1,4 +1,4 @@
-= Board specifications( WOT, sub header it later)=
+
 == Board description ==
 The aux board is a simple control board containing a ATmega328p microcontroller connected to the steering wheel. This board controls all of the auxiliary systems on the car including the lights, signals, wiper, and telemetry equipment (not the horn). for debugging or testing all outputs and inputs have signal LED's that indicate whether a signal is being sent.
 
