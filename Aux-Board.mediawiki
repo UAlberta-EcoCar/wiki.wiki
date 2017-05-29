@@ -1,0 +1,11 @@
+= Board specifications( WOT, sub header it later)=
+== Board description ==
+The aux board is a simple control board containing a ATmega328p microcontroller connected to the steering wheel. This board controls all of the auxiliary systems on the car including the lights, signals, wiper, and telemetry equipment (not the horn). for debugging or testing all outputs and inputs have signal LED's that indicate whether a signal is being sent.
+
+== Control System ==
+
+A set of buttons in the steering wheel pass a signal to the board via an RJ45. The controller then triggers n-mos's to route power to the lights and control the wiper. Use the controller's internal pull-up resistors for the buttons. The power for the lights is passed via two Rj45's one for the front lights one for the rear. A separate connector runs the servo or the wiper. The controller can be programmed through the six pin header at the base of board. A pocket AVR programmer from Sparkfun (we have several around if you ask) the header is polarized so be sure to plug it in correctly. 
+
+== Power System ==
+
+The board is powered by 5v from the aux power board and uses 12v from the same board to power the lights and wiper this is passed using the standard rj11 connector. A 3 amp fuse should be used on the board. At present the board receives 12v through a white mate-and-lock connector on the side of the board this should be changed in the next revision. 
