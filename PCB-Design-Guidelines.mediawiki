@@ -41,6 +41,8 @@ The number of resistors lying around can be greatly reduced by using the same va
 [[images/led_resistors.png]] <br>
 Use a 1k ohm resistor for limiting the current to an LED if it is powered by 5V. 1k should also be good for 3.3V but if you want the LED to be very bright, go with 100 ohms. 1k ohm should also be good when using 12 V (Note: The power loss across the resistor would be 0.1W, this means you need at least a 0805 resistor package to dissipate the heat). 
 
+To lower the power loss in the resistor, consider to use the lowest available voltage source on your board. A 3.3V source would provide the lowest losses. 
+
 If you're using a LED to indicate a power fault, you may not know what the input voltage may be. In this case, you should use a [https://www.digikey.ca/products/en/integrated-circuits-ics/pmic-led-drivers/745?FV=ffe002e9%2C7b8000e%2C7b800ad%2C7b8001c%2C7b80030%2C7b80232%2C7b802c7%2C7b802ed%2C7b8030a%2C7b80314&mnonly=0&newproducts=0&ColumnSort=0&page=1&stock=0&pbfree=0&rohs=0&quantity=0&ptm=0&fid=0&pageSize=25&pkeyword=LED+driver LED driver.] Since an LED that receives more than 25mA is a dead one. LEDs can't dissipate power very well. Remember P=V*I (V=Forward voltage drop of diode).
 
 ==== Pull Up / Pull Down Resistors ====
