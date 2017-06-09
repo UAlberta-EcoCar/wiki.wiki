@@ -1,4 +1,4 @@
-Fuel cell stack efficiency refers to the efficiency of the fuel cell reaction. Fuel cell system efficiency also accounts for the power draw of the necessary FC auxiliaries (ie fans).
+Fuel cell stack efficiency refers to the efficiency of the fuel cell reaction. Fuel cell system efficiency accounts for the efficiency of the stack, as well parasitic losses from the power draw of the necessary FC auxiliaries (ie fans) and hydrogen wasted in purging. Thus, while purging more frequently may increase stack efficiency, it might decrease the fuel cell system efficiency. 
 
 == Peak System Efficiency ==
 [[images/FC_Santin_Power_consumed.png]] <br>
@@ -7,4 +7,9 @@ Santin et. al measured the power draw of the fuel cells auxiliaries systems (fan
 From this curve, we can see that the peak efficiency of a fuel stack is at minimal current, however "FC system is most efficient, not at full power, but at about 1/3 power." (Santin 10.1.8) Pac Car sized it's stack for 1 kW output, but sized it's auxilliary systems for max 300 Watts (Santin 10.2.2)
 
 == CVM, Recirculation and Purging == 
-... 
+One way to increase system efficiency is by optimising the purging of the stack. Ballard recommended purge interval results in about 7% of hydrogen fuel being wasted. This can be decreased which will reduce hydrogen waste, however if the stack is not purge frequently enough inert gas contaminants (ie nitrogen) can diffuse into the anode can form a "plug", which can result in fuel starvation of the stack, which causes rapid and irreversible damage. 
+
+CVM allows us to monitor the voltage level of each cell within the stack, which allows us to monitor the voltage and by extension the level of inert gases within the anode. 
+
+Santin et. al  described how CVM was used to directly monitor the health of each cell and determine the purge procedure of the stack.
+
