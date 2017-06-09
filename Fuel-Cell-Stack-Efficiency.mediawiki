@@ -57,11 +57,16 @@ Practical method employed to minimise Ohmic losses:
 * proper humidification of the stack, too little moisture increases the ohmic losses due to poor ion transport (see "Stack humidification")
 
 == Stack Contamination == 
-The Ballard 1020 ACS is at a disadvantage when it comes to contamination. To quote a conversation with PEM expert Dr. Janusz Blaszczyk:
+Compared to stacks where the reactant air is separated from coolant air (such as stacks by ZBT) The Ballard 1020 ACS is at a disadvantage when it comes to contamination. Filtering the reactant air requires filtering the coolant air also. To quote a conversation with PEM/Recirculation expert Dr. Janusz Blaszczyk:
 : "1020ACS is still an Open Cathode configuration (cooling and reaction air together), which in automotive application on the roads  makes it possible for all contaminants from the road surface and vehicles passing by to contaminate the cathode - diesel, unburned sooth, SOx, COx, NOx, leaked oil/antifreeze/gearbox fluid etc.,  - all of this stuff tends to stick to the cathode catalyst and poison it."
 
-This risk in manageable in a competition setting, where the total hours on the road is minimal, however care should be taken during testing. No tests of the parkade air have been conducted, thus the S02 concentration is unknown, due care should thus be taken, and the stacks should be stored in a clean environment (ie projects room) and tested in clean environment whenever possible. 
+This risk in manageable in a competition setting, where the total hours on the road is minimal, however care should be taken during testing.
 
+According to Ballard (see below), SO2 is the most damaging. No tests of the parkade air have been conducted, thus the S02 concentration is unknown, and representative parking garage SO2 concentration data could not be found online. SO2 seems to be associated predominantly with diesel vehicles. Luckily, it seems newer diesel fuels and engines have taken significant measures to reduce SO2 in exhaust (https://www.ncbi.nlm.nih.gov/books/NBK294260/), thus this may not be an issue. Of the data that could be found, the ambient SO2 levels of a bus terminal appeared to be range from 300 ppb-800 ppb, ("Assessment of air quality in bus terminal stations...", Salama et. al), conversely "Evaluation of Exhaust Pollutants in Iskenderpasa Underground Parking Garage"(Demir et. al) indicated that SO2 levels were not an issue.  
+
+Demir et. al did find however that mean concentrations of CO and NOx could be as high as 4911 ppb and 855 ppb, which in the case of NOx does vastly exceed ballards recommendations (see below). Even if this loss is "recoverable", it still appears to negatively impact the longevity of the catalyst/stack. 
+
+Thus, the stack should be tested in a clean/lab environment as much as possible. 
 
 This section below is from Ballard MAN5100192-0F (Found via google search, no non-disclosure for this doc.)
 <blockquote>
@@ -92,11 +97,11 @@ To understand the depth of the issue of humidification, the reader is highly enc
 Fuel cell companies such as Ballard and Horizon keep their methods of humidification proprietary, but analysis of Section 4.4.6 couple with our experience indicates Horizon Fuel Cells are likely humidified using the "Direct" method, which humidifies the electrolyte directly using wicks and a water reservoir. The Ballard is "Self humidifying" which likely means it uses the humidity of outlet gases to humidify the inlet gases as a means of re-distributing moisture, as described on page 89 of 4.4.6. 
 
 === Humidification of Ballard 1020 ACS === 
-The Ballard 1020 ACS is an open cathode design. It is designed to run with un-humidified inlet hydrogen, and variable humidity inlet air. The basic premise of operation is that water naturally forms on the Cathode (Air) side due to the reaction, and water molecules are also dragged to the cathode by electro-osmotic drag (as described in sect. 4.4.1). Due to these processes, a water concentration gradient exists across the electrolyte. Due to this gradient water diffuses back to the Anode, thus the humidity of the Cathode is what determines the humidity of the Anode.
+The Ballard 1020 ACS is an open cathode design, meaning the air used for reaction is also used for stack cooling. It is designed to run with dry inlet hydrogen, and variable humidity inlet air. The basic premise of operation is that water naturally forms on the Cathode (Air) side due to the reaction, and water molecules are also dragged to the cathode by electro-osmotic drag (as described in sect. 4.4.1). Due to these processes, a water concentration gradient exists across the electrolyte. Due to this gradient water diffuses back to the Anode (Hydrogen) side, thus the amount of moisture of the Cathode is what controls the moisture level of the Anode.
 
-The amount of water produced is proportional to the stack current, thus the stack must remove more water at higher currents to maintain a constant humidity level at the Cathode. How does the 1020 ACS achieve this? It controls the amount of water/ humidity of the cathode by specifying the stack temperature, which in turn determines the rate of water evaporation. At higher currents, the stack is maintained at a higher temperature in order to evaporate the extra water produced. 
+The amount of water produced at the cathode is proportional to the stack current. Thus the at higher currents, the stack must remove more water from the cathode to maintain the correct at higher currents to maintain a constant humidity level at the anode. How does the 1020 ACS achieve this? It controls the moisture level at the cathode by specifying the stack temperature, which in turn determines the rate of water evaporation. At higher currents, the stack is maintained at a higher "optimal" temperature in order to evaporate the extra water produced. 
 
-Thus, if the stack is too warm or cool relative to its "Optimum temperature", the membrane will become to moist or dry, and the performance of the stack will decrease . Ballard reported this in MAN5100192 (found online, not non-disclosure doc)
+Thus, if the stack is too warm or cool relative to its "Optimum temperature", the membrane will become to moist or dry, and the performance of the stack will decrease for reasons described above. Ballard reported this in MAN5100192 (found online, not non-disclosure doc)
 <blockquote>
 [[images/FC_Figure_7.png]] <br>
 
@@ -112,15 +117,24 @@ Note that it can take several minutes to reach steady-state performance once the
 From the above, we can see that temperature control of a 1020ACS is very important to it's efficiency and longevity. However, 1020ACS stacks as they come naturally have a temperature distribution. The edges tend to be cooler, while the core becomes warmer.
 Here's some illustrations of this from MAN5100192-0F (Found via google search, no non-disclosure for this doc.)
 [[images/FC_Figure_9.png]] <br>
-The natural question is would we be able to build a system that could take advantage of the efficiency gains from even temperature distribution, without wasting the extra energy on fans and other auxiliaries? Apparently, yes. The EcoBee's team in Germany built a system that recirculates warm, humid air from the back of the stack to the front to heat and humidify the edges. They reported a 5% increase in system efficiency. However, they didn't have any supercaps and weren't able to make it up the hill at SEME 2016 ;) 
+The natural question is would we be able to build a system that could take advantage of the efficiency gains from even temperature distribution, without wasting the extra energy on fans and other auxiliaries? Obviously, yes! There are several methods to achieve this. The first generation fuel cell enclosure used 5 fans, with the intent of operating the middle fan faster than peripheral fans in order to compensate, however this was never successfully demonstrated.  
+
+The "EcoBee's"  team from Germany built an impressive system that recirculates warm, humid air from the outlet of the stack cathode to the inlet to heat and humidify the edges of the stack. They reported a 5% increase in system efficiency. However, they didn't have any supercaps and weren't able to make it up the hill at SEME 2016 ;) 
 
 [[images/FC_ecobee_poster_top.jpg]] <br>
 [[images/FC_ecobee_poster_bottom.jpg]] <br>
 [[images/FC_EcoBee_system.jpg]] <br>
-=== Humidification Controls Future Work ===
 
-One thing to note, is the Ballard manual is written for a different application than EcoCar is doing. The Ballard 1020 manual seems to be designed for primarily "steady" operations such as supplying backup power, with occasional transients such as a motor starting up. Conversely EcoCar's application is highly dynamic, with the system cycling between different power output levels over just a few minutes. Thus, the "T.Opt" may not be optimal strategy of temperature control for a 1020 ACS in automotive application. 
+=== Humidification/Temperature Controls Future Work ===
 
-For example, according to 10.2.6 of Santin. Et. Al, it seems like Pac Car II used insulating blankets to hold the stack at it's optimum temperature to produce ~ 200W, and tried to only produce power at this point. An area of further research is thus to explore different cooling strategies, that might take advantage of the dynamic nature of the system to minimise fan power without dehydrating the stack. Could we leave the stack at a constant temperature the whole race, or would this dehydrate it? What would happen if we turned off the fans completely between "power" phases like Pac Car II did? 
+One thing to note, is the Ballard manual is written for a different application than EcoCar is doing. 
+
+The Ballard 1020 manual seems to be designed for primarily "steady" operations such as supplying backup power, with occasional transients such as a motor starting up. Conversely EcoCar's application is highly dynamic; the system cycles between different power output levels at intervals of perhaps 1-2 minutes. Thus, trying to achieve "T.Opt" for the instantaneous power level may not be optimal strategy of temperature control for a 1020 ACS in automotive application. 
+
+For example, according to 10.2.6 of Santin. Et. Al, it seems like Pac Car II used insulating blankets to hold the stack at it's optimum temperature to produce ~ 200W, and tried to only produce power at this point, and all systems were turned "off" when not in use. On startup, small hydrogen and air purges were used. 
+
+An area of further research might thus be to explore different cooling strategies that might take advantage of the dynamic nature of the system to minimise fan power without dehydrating the stack. Could we leave the stack at a constant temperature the whole race, or would this dehydrate it? What would happen if we turned off the fans completely between "power" phases like Pac Car II did? 
 
 With the help of data logs from races, the load bank can be used to simulate this dynamic behaviour and test different cooling strategies. 
+
+Another possibility might be to use external humidification, which in a way is what Ecobee's also did with their cathode recirculation apparatus.
