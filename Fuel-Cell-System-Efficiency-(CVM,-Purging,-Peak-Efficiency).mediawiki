@@ -1,0 +1,19 @@
+Fuel cell stack efficiency refers to the efficiency of the fuel cell reaction. Fuel cell system efficiency accounts for the efficiency of the stack, as well parasitic losses from the power draw of the necessary FC auxiliaries (ie fans) and hydrogen wasted in purging. Thus, while purging more frequently will definitely increase stack efficiency, it might increase or decrease the fuel cell system efficiency. 
+
+== Peak System Efficiency ==
+[[images/FC_Santin_Power_consumed.png]] <br>
+Santin et. al measured the power draw of the fuel cells auxiliaries systems (fans, compressor, recirculation pump). By dividing the net power output by the total power output ((Total-Aux)/(Total)) they derived a system efficiency curve. 
+[[images/FC_Santin_Sys_eff.png]] <br>
+From this curve, we can see that the peak efficiency of a fuel stack is at minimal current, however "FC system is most efficient, not at full power, but at about 1/3 power." (Santin 10.1.8) Pac Car sized it's stack for 1 kW output, but sized it's auxilliary systems for max 300 Watts (Santin 10.2.2)
+
+== CVM and Purging == 
+One way to increase system efficiency is by optimising the purging of the stack. Ballard recommends a purge interval for favouring stack longevity, which results in about 7% of hydrogen fuel being wasted. By purging less this can be decreased, however if the stack is not purge frequently enough inert gas contaminants (ie nitrogen) can diffuse into the anode from the cathode across the membrane. In dead-ended operation, these gases will accumulate at one end and for a "plug" which can displace hydrogen and result in fuel starvation of one or more of the cells. Fuel starvation causes rapid, irreversible damage. 
+
+CVM allows us to monitor the voltage level of each cell within the stack. Before a reversal would occur, the voltage of that cell would drop dramatically compared to the other cells. This can be used to identify a fuel starvation scenario, and purge the inert gases accordingly.
+
+Santin et. al  described how CVM was used in their setup 10.2.7  "CVM" and 10.3.4 "System purging"
+
+== Recirculation == 
+
+Another technology commonly used in PEM systems is a hydrogen recirculation system. Hydrogen recirculation systems redistribute inert gases and moisture throughout the stack. These systems are more common with closed-cathode fuel cells, we couldn't find any reported cases of a recirculation systems being used on an open-cathode design such as the Ballard 1020 ACS, thus efficiency gains achievable are unknown. Determining the effectiveness of this system would require significant "Design of experiment" style testing, after the system is completed. A parts list/design was completed in a 2016 MecE 409 project, available in the 2016/2017 systems fuel cell drive, the total cost was estimated to be ~ $700. 
+ 
