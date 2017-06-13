@@ -7,7 +7,7 @@ For writing pages, we suggest "MediaWiki" edit mode, since this automatically ge
 This is a collection of general tutorials, advice, know how and guidelines. <br>
 [https://github.com/UAlberta-EcoCar/wiki/wiki/Abbreviations-and-Acronyms Common Abbreviations and Acronyms]<br>
 [https://github.com/UAlberta-EcoCar/wiki/wiki/PCB-Design-Guidelines PCB Design]<br>
-[https://github.com/UAlberta-EcoCar/wiki/wiki/Fuel-Cell-Stack-Efficiency Fuel Cell Stack Efficiency]<br>
+[https://github.com/UAlberta-EcoCar/wiki/wiki/Fuel-Cell-Stack-Efficiency Fuel Cell Stack Efficiency(Theoretical + practical basics, contamination, humidification)]<br>
 [https://github.com/UAlberta-EcoCar/wiki/wiki/Fuel-Cell-System-Efficiency Fuel Cell System Efficiency (CVM, Purging, Recirculation)]<br>
 
 == System Operation: ==
