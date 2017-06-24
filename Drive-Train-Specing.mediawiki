@@ -1,12 +1,7 @@
 # Intro 
 This page will eventually contain the procedures used to select a motor and decide on optimal drive train gear ratio, etc. For now it will just be a random collection of Reegan's notes...
-# Motor Selection Criteria
-## Starting Torque
-Motor needs enough torque to start moving the car
-Alice is projected to weigh ~170 kg after modifications
-## Acceleration
-want to be able to reach top speed (50 km/hr) in around 10 seconds
-## Top Speed
+# Motor Selection
+## Start with top speed criteria
 top speed depends on motor loading and voltage which depends on fuel cell loading which depends on motor loading
 at 50 km/hr drag forces will be roughly 1000W . it is going to be hard to match motor characteristics to fuel cell curve at that power.
 [[images/SpecingDriveTrain/CarDragvsSpeed.png]]
@@ -14,11 +9,8 @@ at 50 km/hr drag forces will be roughly 1000W . it is going to be hard to match 
 [[images/SpecingDriveTrain/FuelcellVoltagevsPower.png]]
 at 50 km/hr car drag will be 800W. assuming 80% efficient motor and 90% efficient gear train that means fuel cell will need to put out 1100W. At that power stack voltage is ~30 V. therefor need to find motor/gear ratio combo that can reach 50 km/hr at 30V.
 [[images/SpecingDriveTrain/DragTorqueatWheelsvsSpeed.png]]
+Note the above torques and powers are minimums, you want a motor with more power in order to get acceleration.
 
-## Hill Climbing
-climbing a hill might require more torque than starting and also requires that torque at a higher speed.
-## Efficiency
-many ways to look at efficiency... motor efficiency, drive train power efficiency, fuel cell efficiency, and overall fuel economy. optimizing one might hurt overall performance.
 # List of motors
 [https://docs.google.com/a/ualberta.ca/spreadsheets/d/1FFGBk9etoMqN38JrLZga5RdPDDByjbPAcagJiL2wyVY/edit?usp=sharing list]
 # Resources
