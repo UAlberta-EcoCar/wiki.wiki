@@ -9,9 +9,9 @@ want to be able to reach top speed (50 km/hr) in around 10 seconds
 ## Top Speed
 top speed depends on motor loading and voltage which depends on fuel cell loading which depends on motor loading
 at 50 km/hr drag forces will be roughly 1000W . it is going to be hard to match motor characteristics to fuel cell curve at that power.
-[[File:images/SpecingDriveTrain/CarDragvsSpeed.png]]
-[[File:images/SpecingDriveTrain/CarDragPowervsSpeed.png]]
-[[File:images/SpecingDriveTrain/FuelcellVoltagevsPower.png]]
+[[images/SpecingDriveTrain/CarDragvsSpeed.png]]
+[[images/SpecingDriveTrain/CarDragPowervsSpeed.png]]
+[[images/SpecingDriveTrain/FuelcellVoltagevsPower.png]]
 at 50 km/hr car drag will be 800W. assuming 80% efficient motor and 90% efficient gear train that means fuel cell will need to put out 1100W. At that power stack voltage is ~30 V. therefor need to find motor/gear ratio combo that can reach 50 km/hr at 30V.
 ## Hill Climbing
 climbing a hill might require more torque than starting and also requires that torque at a higher speed.
