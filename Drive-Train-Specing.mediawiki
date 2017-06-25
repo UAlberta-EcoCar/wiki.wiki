@@ -14,3 +14,4 @@ Note the above torques and powers are minimums, you want a motor with more power
 # List of motors
 [https://docs.google.com/a/ualberta.ca/spreadsheets/d/1FFGBk9etoMqN38JrLZga5RdPDDByjbPAcagJiL2wyVY/edit?usp=sharing list]
 # Resources
+[
