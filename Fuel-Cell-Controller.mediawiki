@@ -13,7 +13,6 @@ This will be a ton of work.
 === Hydrogen Sensor Board ===
 === Motor Controller ===
 === CVM Board ===
-test
 === Fuel Cell Enclosure ===
 === Summary Table ===
 == DS3231 RTC ==
