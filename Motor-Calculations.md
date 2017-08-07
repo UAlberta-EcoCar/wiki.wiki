@@ -1,0 +1,1 @@
+Please see relevent documents elsewhere, including MecE-460 2017 (See MecE drive), C1.1 for calculating load, and C2.1 (corrected) for sizing a relevant motor (DC). These calcs can be used as a first approximation for BLDC, but Maxon warned this could result in errors "Up to 50%". 
