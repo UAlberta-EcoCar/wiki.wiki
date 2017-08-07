@@ -1,2 +1,13 @@
 = Intro =
+== Gheto Diagram == 
+[Tank]
+[Regulator]
+[Supply Valve]
+[Bulkhead]
+[Stack Inlet]
+- Requires 5/16" OD tubing
+[Stack Outlet]
+- Requires 5/16" OD Tubing
+[Bulkhead]
+
 This page is for providing details on how hydrogen gets from the cylinder to the fuel cell. Diagrams and specifications like tubing materials and valve part numbers should be included.
