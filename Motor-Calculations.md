@@ -1,1 +1,3 @@
-Please see relevent documents elsewhere, including MecE-460 2017 (See MecE drive), C1.1 for calculating load, and C2.1 (corrected) for sizing a relevant motor (DC). These calcs can be used as a first approximation for BLDC, but Maxon warned this could result in errors "Up to 50%". 
+Please see relevent documents elsewhere, including MecE-460 2017 project "2018 drivetrain" (See MecE drive). Look at C1.1 for calculating load, and C2.1 (corrected) for sizing a relevant motor (DC). These calcs can be used as a first approximation for BLDC, but Maxon warned this could result in errors "Up to 50%". These Calcs were successfully used to size the drivetrain for sophie. Use a safety factor on speed and FC voltage. Things that weren't accounted for in these calcs, that should be considered in the future (based on our experience at detroit 2017):
+1. Wind speed
+2. Underperformance of fuel cell due to low FC temperature
