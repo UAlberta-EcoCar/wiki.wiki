@@ -15,6 +15,7 @@ This is a collection of general tutorials, advice, know how and guidelines. <br>
 [https://github.com/UAlberta-EcoCar/wiki/wiki/Air-Starves Air Starve Procedure] <br>
 [https://github.com/UAlberta-EcoCar/wiki/wiki/Fuel-Cell-Conditioning Conditioning Procedure] <br>
 [https://github.com/UAlberta-EcoCar/wiki/wiki/Pre-Race Pre-Race Procedure] <br>
+[https://github.com/UAlberta-EcoCar/wiki/wiki/Gas-Connections Gas Connections] <br>
 
 == Design Documentation: ==
 This will be the location of our complete design documentation.
