@@ -15,14 +15,13 @@ This is a collection of general tutorials, advice, know how and guidelines. <br>
 [https://github.com/UAlberta-EcoCar/wiki/wiki/Air-Starves Air Starve Procedure] <br>
 [https://github.com/UAlberta-EcoCar/wiki/wiki/Fuel-Cell-Conditioning Conditioning Procedure] <br>
 [https://github.com/UAlberta-EcoCar/wiki/wiki/Pre-Race Pre-Race Procedure] <br>
-[https://github.com/UAlberta-EcoCar/wiki/wiki/Gas-Connections Gas Connections] <br>
+[https://github.com/UAlberta-EcoCar/wiki/wiki/Hydrogen-Supply-System Hydrogen Supply System] <br>
 
 == Design Documentation: ==
 This will be the location of our complete design documentation.
 === Drive System: ===
 Anything related to moving the car is documented here.
 [https://github.com/UAlberta-EcoCar/wiki/wiki/System-Overview System Overview] <br>
-[https://github.com/UAlberta-EcoCar/wiki/wiki/Hydrogen-Supply-System Hydrogen Supply System] <br>
 [https://github.com/UAlberta-EcoCar/wiki/wiki/Power-Diagram Power Diagram] <br>
 [https://github.com/UAlberta-EcoCar/wiki/wiki/Relay-Board Relay Board] <br>
 [https://github.com/UAlberta-EcoCar/wiki/wiki/FC-Power-Board FC Power Board] <br>
