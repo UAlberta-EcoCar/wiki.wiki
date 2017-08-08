@@ -1,5 +1,5 @@
 = Intro =
-== Gheto Diagram - Testing Mode == 
+== Ghetto Diagram Sophie - No Flowmeter == 
 '''[Tank]'''
 
 {350 CGA - to - 1/4in NPT union}
@@ -8,7 +8,7 @@
 
 {1/4in NPT-to-1/4in tube union}
 
-{1/4in Tubing}(Approx 1")
+{1/4in Tubing}(Approx 1", Note: S.Valve as close as possible to Regulator according to SEM rules)
 
 {1/4in - to - 10-32 UNF Union}
 
@@ -18,11 +18,48 @@
 
 {1/4in tubing}
 
-{1/4in - to - G-1/4 in union}
+{1/4in - to - 5/16 in union}
+
+{5/16in tubing}
+
+{5/16in Elbow}
+
+{5/16in tubing}(approx 1 in)
+
+{5/16in Bulkhead union}
+
+'''[FC-Enclosure]'''
+
+{5/16in Bulkhead union}
+
+{5/16in tubing}(approx 10 in)
+
+'''[Exit]'''
+
+== Ghetto Diagram Sophie- Flowmeter Mode == 
+'''[Tank]'''
+
+{350 CGA - to - 1/4in NPT union}
+
+'''[Regulator]'''
+
+{1/4in NPT-to-1/4in tube union}
+
+{1/4in Tubing}(Approx 1", Note: S.Valve as close as possible to Regulator according to SEM rules)
+
+{1/4in - to - 10-32 UNF Union}
+
+'''[S_Valve]'''
+
+{1/4in - to - 10-32 UNF Union}
+
+{1/4in tubing} (approx 6")
+
+{1/4in - to - G-1/4 union}
 
 '''[Flowmeter]'''
 
-{1/4in - to - G-1/4 in union}
+{1/4in - to - G-1/4 union}
 
 {1/4in tubing}
 
@@ -32,15 +69,15 @@
 
 {5/16in Elbow}
 
-{5/16in tubing}
+{5/16in tubing}(approx 1 in)
 
 {5/16in Bulkhead union}
 
-'''[FC Enclosure]'''
+'''[FC-Enclosure]'''
 
 {5/16in Bulkhead union}
 
-{5/16in tubing}
+{5/16in tubing}(approx 10 in)
 
 '''[Exit]'''
 
@@ -64,6 +101,10 @@ for Chemicals, Flexible
 | INDUSTRIAL OEM
 Pressure Transducer AST4000
 |AST4000-A-V0025-P-3-A-1-000
+|-
+| Swagelok fittings
+| Many many, see packing slips inside the fittings box 
+|Too many
 |}
 
 This page is for providing details on how hydrogen gets from the cylinder to the fuel cell. Diagrams and specifications like tubing materials and valve part numbers should be included.
