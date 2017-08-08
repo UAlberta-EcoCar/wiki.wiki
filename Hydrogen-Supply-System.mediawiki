@@ -2,6 +2,8 @@
 == Gheto Diagram - Testing Mode == 
 '''[Tank]'''
 
+{350 CGA - to - 1/4in NPT union}
+
 '''[Regulator]'''
 
 {1/4in NPT-to-1/4in tube union}
@@ -11,20 +13,35 @@
 {1/4in - to - 10-32 UNF Union}
 
 '''[S_Valve]'''
+
 {1/4in - to - 10-32 UNF Union}
+
 {1/4in tubing}
+
 {1/4in - to - G-1/4 in union}
+
 '''[Flowmeter]'''
+
 {1/4in - to - G-1/4 in union}
+
 {1/4in tubing}
+
 {1/4in - to - 5/16 in union}
+
 {5/16in tubing}
+
 {5/16in Elbow}
+
 {5/16in tubing}
+
 {5/16in Bulkhead union}
+
 '''[FC Enclosure]'''
+
 {5/16in Bulkhead union}
+
 {5/16in tubing}
+
 '''[Exit]'''
 
 == Parts List == 
