@@ -10,4 +10,20 @@
 - Requires 5/16" OD Tubing
 [Bulkhead]
 
+{| class="wikitable"
+|-
+! Common Name
+! Manufacturer Name
+! Part Number
+|-
+| 5/16in Tubing
+| Crack­Resistant Teflon® PFA Semi­Clear Tube
+for Chemicals, Flexible
+| McMaster-Carr 51805K87
+|-
+| S.Valve and P.Valve
+| 411 Series 2-Way Miniature Solenoid Valve
+| ASCO 411L1112HVS
+|}
+
 This page is for providing details on how hydrogen gets from the cylinder to the fuel cell. Diagrams and specifications like tubing materials and valve part numbers should be included.
