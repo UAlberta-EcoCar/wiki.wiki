@@ -1,4 +1,5 @@
 = Intro =
+This page is for providing details on how hydrogen gets from the cylinder to the fuel cell. Diagrams and specifications like tubing materials and valve part numbers should be included.
 == Ghetto Diagram Sophie - No Flowmeter == 
 '''[Tank]'''
 
@@ -14,13 +15,13 @@
 
 '''[S_Valve]'''
 
-{1/4in - to - 10-32 UNF Union}
+{1/4in - to - 10-32 UNF Union} (note: unable to find 10-32 to 5/16in union, or 5/16in to 1/4in bulkhead union...would simplify things if we could find. FC stack inlet and outlet are 5/16in tubing.)
 
-{1/4in tubing}
+{1/4in tubing} 
 
 {1/4in - to - 5/16 in union}
 
-{5/16in tubing}
+{5/16in tubing} 
 
 {5/16in Elbow}
 
@@ -95,8 +96,17 @@ for Chemicals, Flexible
 |-
 | S.Valve and P.Valve
 | 411 Series 2-Way Miniature Solenoid Valve
-| ASCO 411L1112HVS
+| ASCO 411L3112HVS
 |-
+| Backup Valve (Manifold mount)
+| 411 Series 2-Way Miniature Solenoid Valve
+| ASCO 411M3112HVS
+|-
+| Manifold for backup valve
+| STANDARD GENERAL SERVICE MANIFOLD ASSEMBLIES
+| ASCO 51140001-01
+|-
+
 | Pressure Sensor
 | INDUSTRIAL OEM
 Pressure Transducer AST4000
@@ -107,4 +117,3 @@ Pressure Transducer AST4000
 |Too many
 |}
 
-This page is for providing details on how hydrogen gets from the cylinder to the fuel cell. Diagrams and specifications like tubing materials and valve part numbers should be included.
