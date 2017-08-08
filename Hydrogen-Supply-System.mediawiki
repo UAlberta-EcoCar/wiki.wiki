@@ -3,13 +3,21 @@
 [Tank]
 
 [Regulator]
+
+{1/4in NPT-to-1/4in tube union}
+
 [Supply Valve]
+
 [Bulkhead]
+
 [Stack Inlet]
 - Requires 5/16" OD tubing
+
 [Stack Outlet]
 - Requires 5/16" OD Tubing
+
 [Bulkhead]
+Exit
 
 == Parts List == 
 {| class="wikitable"
