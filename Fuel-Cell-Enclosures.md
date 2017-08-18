@@ -1,1 +1,5 @@
-In progress
+## Enclosure Intro
+  
+## Sofie's Enclosure
+
+## Alice's Enclosure  
