@@ -3,7 +3,7 @@
 !colspan="6"|Ethernet 1: Pressure Gauges
 |-
 |1
-|12V
+|FC12V
 |-
 |2
 |Pressure 1
