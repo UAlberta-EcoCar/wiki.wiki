@@ -31,88 +31,60 @@
 !colspan="6"|Ethernet 2: Relay Board 1
 |-
 |1
-|
+|FC5V
 |-
 |2
-|
+|FCC_RELAY
 |-
 |3
-|
+|CAP_RELAY
 |-
 |4
-|
+|MOTOR_RELAY
 |-
 |5
-|
+|CHARGE_RELAY
 |-
 |6
-|
+|GND
 |-
 |7
-|
+|GND
 |-
 |8
-|
+|GND
 |}
 
 {| class="wikitable"
 !colspan="6"|Ethernet 3: Relay Board 2
 |-
 |1
-|
+|FC_VOLT
 |-
 |2
-|
+|MOTOR_VOLT
 |-
 |3
-|
+|CAP_VOLT
 |-
 |4
-|
+|FC_CURR
 |-
 |5
-|
+|MOTOR_CURR
 |-
 |6
-|
+|CAP_CURR
 |-
 |7
-|
+|FC5V
 |-
 |8
-|
+|GND
 |}
 
 {| class="wikitable"
-!colspan="6"|Ethernet 4: Relay Board 3
-|-
-|1
-|
-|-
-|2
-|
-|-
-|3
-|
-|-
-|4
-|
-|-
-|5
-|
-|-
-|6
-|
-|-
-|7
-|
-|-
-|8
-|
-|}
-
-{| class="wikitable"
-!colspan="6"|Ethernet 5: Temperature Sensors
+!colspan="6"|Ethernet 4: Temperature Sensors
 |-
 |1
 |FCTEMP 1
@@ -140,7 +112,7 @@
 |}
 
 {| class="wikitable"
-!colspan="6"|Ethernet 6: Temperature Sensors
+!colspan="6"|Ethernet 5: Temperature Sensors
 |-
 |1
 |TEMP 3
@@ -367,42 +339,42 @@
 !colspan="6"|6P6C 1: FC Power
 |-
 |1
-|
+|GND
 |-
 |2
-|
+|FC5V
 |-
 |3
-|
+|FC12V
 |-
 |4
-|
+|FC12V
 |-
 |5
-|
+|FC5V
 |-
 |6
-|
+|GND
 |}
 
 {| class="wikitable"
 !colspan="6"|6P6V 2: Aux Power
 |-
 |1
-|
+|GND
 |-
 |2
-|
+|AUX5V
 |-
 |3
-|
+|AUX12V
 |-
 |4
-|
+|AUX12V
 |-
 |5
-|
+|AUX5V
 |-
 |6
-|
+|GND
 |}
