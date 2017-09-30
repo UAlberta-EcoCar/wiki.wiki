@@ -1,2 +1,2 @@
-[https://github.com/UAlberta-EcoCar/wiki/wiki/Fuel-Cell-Controller-Pinout Fuel Cell Controller] <br>
+[https://github.com/UAlberta-EcoCar/wiki/wiki/Fuel-Cell-Controller-Pinout Fuel Cell Controller Pinout] <br>
 [https://github.com/UAlberta-EcoCar/wiki/wiki/Connections-to-Nucleo-Board Connections to STM Nucleo Board] <br>
