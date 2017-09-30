@@ -7,7 +7,7 @@
 |H2_OK(3V)
 |-
 |2
-|EXTRA_SIG(3V)
+|NC
 |-
 |3
 |NC
