@@ -58,6 +58,7 @@
 
 {| class="wikitable"
 !colspan="6"|6P6C 1 Aux Power
+|-
 |1
 |GND
 |-
