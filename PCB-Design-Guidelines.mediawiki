@@ -151,8 +151,23 @@ Surface mount LEDs smaller than [https://github.com/UAlberta-EcoCar/Standard-Eag
 == MOSFETS ==
 === Driving Coils / Relays ===
 ==== High Side Switch ====
+The following part is a recommended p-mosfet for switching loads <= 1 A with a microcontroller.
+{| class="wikitable"
+|-
+! Manufacturer Number
+! Digikey Number
+! Package
+! Max Voltage
+|-
+| DMN3023L-7
+| [https://www.digikey.ca/products/en?keywords=DMP3056L-7DICT-ND DMP3056L-7DICT-ND]
+| SOT-23 ([ Eagle lbr]) 
+| 20 V
+|}
+Requires something to drive the mosfet. recommended to use opto-isolator.
+
 ==== Low Side Switch ====
-The following part is recommended for switching loads <= 1 A with a 5 or 3.3V micro-controller.
+The following part is recommended for switching loads ~ 1 A with a 5 or 3.3V micro-controller.
 {| class="wikitable"
 |-
 ! Manufacturer Number
