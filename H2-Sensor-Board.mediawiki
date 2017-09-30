@@ -1,0 +1,78 @@
+= Pinout =
+
+{| class="wikitable"
+!colspan="6"|Ethernet 1: Legacy Connector
+|-
+|1
+|H2_OK(3V)
+|-
+|2
+|EXTRA_SIG(3V)
+|-
+|3
+|NC
+|-
+|4
+|NC
+|-
+|5
+|GND
+|-
+|6
+|AUX12V
+|-
+|7
+|NC
+|-
+|8
+|AUX5V
+|}
+
+{| class="wikitable"
+!colspan="6"|Ethernet 2: To New Controller
+|-
+|1
+|STOP(3V)
+|-
+|2
+|H2_OK(3V)
+|-
+|3
+|ESTOP1(3V)
+|-
+|4
+|ESTOP2(3V)
+|-
+|5
+|GND
+|-
+|6
+|GND
+|-
+|7
+|GND
+|-
+|8
+|GND
+|}
+
+{| class="wikitable"
+!colspan="6"|6P6C 1 Aux Power
+|1
+|GND
+|-
+|2
+|AUX5V
+|-
+|3
+|AUX12V
+|-
+|4
+|AUX12V
+|-
+|5
+|AUX5V
+|-
+|6
+|GND
+|}
