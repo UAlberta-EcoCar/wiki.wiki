@@ -310,33 +310,37 @@
 {| class="wikitable"
 !colspan="6"|Ethernet 12: Valves
 |-
+!colspan="6"|12V Outputs for driving valves, solenoids, etc.
+|-
 |1
-|
+|Valve1
 |-
 |2
-|
+|GND
 |-
 |3
-|
+|Valve2
 |-
 |4
-|
+|GND
 |-
 |5
-|
+|Valve3
 |-
 |6
-|
+|GND
 |-
 |7
-|
+|Valve4
 |-
 |8
-|
+|GND
 |}
 
 {| class="wikitable"
 !colspan="6"|6P6C 1: FC Power
+|-
+!colspan="6"|Connects to the Fuel Cell Power Board
 |-
 |1
 |GND
@@ -359,6 +363,8 @@
 
 {| class="wikitable"
 !colspan="6"|6P6V 2: Aux Power
+|-
+!colspan="6"|Connects to the Auxiliary Power Board
 |-
 |1
 |GND
