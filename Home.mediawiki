@@ -28,7 +28,7 @@ Anything related to moving the car is documented here.
 [https://github.com/UAlberta-EcoCar/wiki/wiki/Sensor-Diagram Sensor Diagram] <br>
 [https://github.com/UAlberta-EcoCar/wiki/wiki/Fuel-Cell-Controller Fuel Cell Controller] <br>
 [https://github.com/UAlberta-EcoCar/wiki/wiki/Blank-Page Mosfet Board] <br>
-[https://github.com/UAlberta-EcoCar/wiki/wiki/Blank-Page Hydrogen Sensor] <br>
+[https://github.com/UAlberta-EcoCar/wiki/wiki/H2-Sensor-Board Hydrogen Sensor Board] <br>
 [https://github.com/UAlberta-EcoCar/wiki/wiki/Blank-Page Motor Controller] <br>
 
 === Auxiliary Systems ===
