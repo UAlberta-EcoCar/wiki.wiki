@@ -20,7 +20,7 @@ This is a collection of general tutorials, advice, know how and guidelines. <br>
 == Design Documentation: ==
 This will be the location of our complete design documentation.
 === Drive System: ===
-Anything related to moving the car is documented here.
+Anything related to moving the car is documented here. <br>
 [https://github.com/UAlberta-EcoCar/wiki/wiki/System-Overview System Overview] <br>
 [https://github.com/UAlberta-EcoCar/wiki/wiki/Power-Diagram Power Diagram] <br>
 [https://github.com/UAlberta-EcoCar/wiki/wiki/Relay-Board Relay Board] <br>
@@ -32,9 +32,9 @@ Anything related to moving the car is documented here.
 [https://github.com/UAlberta-EcoCar/wiki/wiki/Blank-Page Motor Controller] <br>
 
 === Auxiliary Systems ===
-Other systems are documented here.
+Other systems are documented here. <br>
 [https://github.com/UAlberta-EcoCar/wiki/wiki/Aux-Board Aux Board] <br>
-[https://github.com/UAlberta-EcoCar/wiki/wiki/Blank-Page Horn] <br>
+[https://github.com/UAlberta-EcoCar/wiki/wiki/Horn Horn] <br>
 [https://github.com/UAlberta-EcoCar/wiki/wiki/Blank-Page Windshield Wiper] <br>
 [https://github.com/UAlberta-EcoCar/wiki/wiki/Blank-Page Phone App] <br>
 
