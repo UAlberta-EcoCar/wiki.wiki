@@ -171,7 +171,7 @@
 !colspan="6"|Ethernet 7: Mass Flow Connector
 |-
 |1
-|12V
+|FC12V
 |-
 |2
 |
