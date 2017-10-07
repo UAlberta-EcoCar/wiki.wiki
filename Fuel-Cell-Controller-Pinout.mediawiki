@@ -168,7 +168,7 @@
 |}
 
 {| class="wikitable"
-!colspan="6"|Ethernet 7: Fans 1
+!colspan="6"|Ethernet 7: Fans
 |-
 |1
 |FANS_SWITCH
