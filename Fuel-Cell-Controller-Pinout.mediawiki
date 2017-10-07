@@ -90,85 +90,29 @@
 |FCTEMP 1
 |-
 |2
-|GND
-|-
-|3
 |FCTEMP 2
 |-
-|4
-|GND
-|-
-|5
+|3
 |TEMP 1
 |-
-|6
-|GND
-|-
-|7
+|4
 |TEMP 2
 |-
-|8
-|GND
-|}
-
-{| class="wikitable"
-!colspan="6"|Ethernet 5: Temperature Sensors
-|-
-|1
+|5
 |TEMP 3
 |-
-|2
-|GND
-|-
-|3
+|6
 |TEMP 4
 |-
-|4
-|GND
-|-
-|5
+|7
 |TEMP 5
 |-
-|6
-|GND
-|-
-|7
-|TEMP 6
-|-
 |8
 |GND
 |}
 
 {| class="wikitable"
-!colspan="6"|Ethernet 6: Temperature Sensors
-|-
-|1
-|TEMP 7
-|-
-|2
-|GND
-|-
-|3
-|TEMP 8
-|-
-|4
-|GND
-|-
-|5
-|TEMP 9
-|-
-|6
-|GND
-|-
-|7
-|TEMP 10
-|-
-|8
-|GND
-|}
-
-{| class="wikitable"
-!colspan="6"|Ethernet 7: Mass Flow Connector
+!colspan="6"|Ethernet 5: Mass Flow Connector
 |-
 |1
 |FC12V
@@ -196,7 +140,7 @@
 |}
 
 {| class="wikitable"
-!colspan="6"|Ethernet 8: H2 Sensor Board
+!colspan="6"|Ethernet 6: H2 Sensor Board
 |-
 |1
 |STOP
@@ -224,7 +168,7 @@
 |}
 
 {| class="wikitable"
-!colspan="6"|Ethernet 9: Fans 1
+!colspan="6"|Ethernet 7: Fans 1
 |-
 |1
 |
@@ -252,7 +196,7 @@
 |}
 
 {| class="wikitable"
-!colspan="6"|Ethernet 10: Fans 2
+!colspan="6"|Ethernet 8: Fans 2
 |-
 |1
 |
@@ -280,7 +224,7 @@
 |}
 
 {| class="wikitable"
-!colspan="6"|Ethernet 11: Fans 3
+!colspan="6"|Ethernet 9: Fans 3
 |-
 |1
 |
@@ -308,7 +252,7 @@
 |}
 
 {| class="wikitable"
-!colspan="6"|Ethernet 12: Valves
+!colspan="6"|Ethernet 10: Valves
 |-
 !colspan="6"|12V Outputs for driving valves, solenoids, etc.
 |-
