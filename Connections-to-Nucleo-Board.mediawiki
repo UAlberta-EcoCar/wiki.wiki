@@ -1,5 +1,7 @@
 =Connections to Nucleo Board =
 
+Right now the pinouts are on the drive on a spreadsheet: https://docs.google.com/spreadsheets/d/1HvfvEhSRpf7DhLlQlDqiQhU8DUyZVMbqLSmpNBpeUgA/edit#gid=0
+
 {| class="wikitable"
 !colspan="6"|CN8
 |-
