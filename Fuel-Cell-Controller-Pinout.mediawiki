@@ -87,25 +87,25 @@
 !colspan="6"|Ethernet 4: Temperature Sensors
 |-
 |1
-|FCTEMP 1
+|FCTEMP_1
 |-
 |2
-|FCTEMP 2
+|FCTEMP_2
 |-
 |3
-|TEMP 1
+|TEMP_1
 |-
 |4
-|TEMP 2
+|TEMP_2
 |-
 |5
-|TEMP 3
+|TEMP_3
 |-
 |6
-|TEMP 4
+|TEMP_4
 |-
 |7
-|TEMP 5
+|TEMP_5
 |-
 |8
 |GND
