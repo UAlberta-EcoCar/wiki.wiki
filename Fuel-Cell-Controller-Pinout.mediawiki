@@ -168,7 +168,7 @@
 |}
 
 {| class="wikitable"
-!colspan="6"|Ethernet 7: Fans
+!colspan="6"|Ethernet 7: Fans 1
 |-
 |1
 |FANS_SWITCH
@@ -196,30 +196,58 @@
 |}
 
 {| class="wikitable"
-!colspan="6"|Ethernet 8: Valves
+!colspan="6"|Ethernet 8: Fans 2
+|-
+|1
+|TACH_4
+|-
+|2
+|PWM_4
+|-
+|3
+|TACH_5
+|-
+|4
+|PWM_5
+|-
+|5
+|
+|-
+|6
+|
+|-
+|7
+|
+|-
+|8
+|
+|}
+
+{| class="wikitable"
+!colspan="6"|Ethernet 9: Valves
 |-
 !colspan="6"|12V Outputs for driving valves, solenoids, etc.
 |-
 |1
-|Valve1
+|VALVE_1
 |-
 |2
 |GND
 |-
 |3
-|Valve2
+|VALVE_2
 |-
 |4
 |GND
 |-
 |5
-|Valve3
+|VALVE_3
 |-
 |6
 |GND
 |-
 |7
-|Valve4
+|VALVE_4
 |-
 |8
 |GND
