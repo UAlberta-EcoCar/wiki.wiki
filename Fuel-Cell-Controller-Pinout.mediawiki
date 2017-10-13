@@ -6,16 +6,16 @@
 |FC12V
 |-
 |2
-|Pressure 1
+|PRESSURE_1
 |-
 |3
-|Pressure 2
+|PRESSURE_2
 |-
 |4
-|Pressure 3
+|PRESSURE_3
 |-
 |5
-|Pressure 4
+|PRESSURE_4
 |-
 |6
 |
