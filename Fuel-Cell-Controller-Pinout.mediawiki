@@ -171,7 +171,7 @@
 !colspan="6"|Ethernet 7: Fans 1
 |-
 |1
-|FANS_SWITCH
+|FANS_SWITCH_1
 |-
 |2
 |TACH_1
@@ -180,16 +180,16 @@
 |PWM_1
 |-
 |4
-|TACH_2
+|FANS_SWITCH_2
 |-
 |5
-|PWM_2
+|TACH_2
 |-
 |6
-|TACH_3
+|PWM_2
 |-
 |7
-|PWM_3
+|
 |-
 |8
 |GND
@@ -199,16 +199,16 @@
 !colspan="6"|Ethernet 8: Fans 2
 |-
 |1
-|TACH_4
+|FANS_SWITCH_3
 |-
 |2
-|PWM_4
+|TACH_3
 |-
 |3
-|TACH_5
+|PWM_3
 |-
 |4
-|PWM_5
+|
 |-
 |5
 |
