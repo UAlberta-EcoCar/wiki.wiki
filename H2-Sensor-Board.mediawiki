@@ -34,7 +34,7 @@
 {| class="wikitable"
 !colspan="6"|Ethernet 2: To New Controller
 |-
-!colspan="6"|For 2017/2018 System
+!colspan="6"|For 2017/2018 System (Not implemented in current version of board)
 |-
 |1
 |STOP
