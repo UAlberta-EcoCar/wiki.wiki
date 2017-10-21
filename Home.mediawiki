@@ -42,9 +42,13 @@ Other systems are documented here. <br>
 I am thinking of merging this into the above sections. <br>
 [https://github.com/UAlberta-EcoCar/wiki/wiki/Fuel-Cell-Sizing Fuel Cell Sizing] <br>
 [https://github.com/UAlberta-EcoCar/wiki/wiki/Motor-Calculations Motor Calculations] <br>
+[https://github.com/UAlberta-EcoCar/wiki/wiki/Drive-Train-Specing Motor Selection] <br>
 [https://github.com/UAlberta-EcoCar/wiki/wiki/Blank-Page Car Simulation] <br>
 [https://github.com/UAlberta-EcoCar/wiki/wiki/Blank-Page Fuel Cell Fan Sizing] <br>
 [https://github.com/UAlberta-EcoCar/wiki/wiki/Blank-Page Aux Battery Sizing] <br>
+
+== Other ==
+[https://github.com/UAlberta-EcoCar/wiki/wiki/Driving-Strategy Driving Strategy]
 
 = Revision History =
 October 21 2017: Started Tracking Revision History
