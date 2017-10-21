@@ -223,6 +223,7 @@ We use RJ 11 (6P6C) connectors for routing power directly to boards.
 |}
 The following is the standard pin-out for the team. (Note: Ryan previously messed up the eagle part :) This has been fixed as of May 9 2017 and the pin-out has changed from 2016. Be careful using older boards) <br>
 [[images/RJ11_Pinout.PNG]]
+When higher current is required you can use this two pin connector 
 {| class="wikitable"
 |- 
 !Manufacturer Number
