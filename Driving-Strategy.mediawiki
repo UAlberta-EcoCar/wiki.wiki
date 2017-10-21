@@ -4,7 +4,6 @@ Driving strategy greatly impacts fuel efficiency. This page will eventually be a
 = links =
 [https://en.wikipedia.org/wiki/Energy-efficient_driving Wikipedia Energy Efficient Driving] <br>
 
-= Strategies =
 == Cruising ==
 
 == Pulse and Glide ==
