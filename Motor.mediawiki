@@ -1,0 +1,8 @@
+= Motor =
+== Motor Details ==
+
+== Motor Selection Details ==
+
+
+= Revision History =
+October 21 2017: Made initial document
