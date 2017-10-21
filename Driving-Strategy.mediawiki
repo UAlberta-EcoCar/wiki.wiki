@@ -1,7 +1,7 @@
 # Intro
 Driving strategy greatly impacts fuel efficiency. This page will eventually be a well organized list of compiled research on efficient driving strategies. For now, it will be a list of Reegan's random notes.
 
-#links
+# links
 [https://en.wikipedia.org/wiki/Energy-efficient_driving Wikipedia Energy Efficient Driving]
 
 # Cruising
