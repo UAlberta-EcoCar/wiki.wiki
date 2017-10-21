@@ -241,5 +241,15 @@ These are the smallest fuses I could find on Digikey.
 == Crystal Oscillator ==
 Use crystal oscillators in the HC49/US package size.
 
+== Board Power Considerations ==
+[https://electronics.stackexchange.com/questions/18874/how-to-carry-high-current-on-pcb] <br>
+[https://electronics.stackexchange.com/questions/7692/maximum-trace-temperature-on-fr-4] <br>
+=== Standards ===
+These Standards are for up to 35 Amps <br>
+IPC - 2152 <br>
+MIL -STD. 275E <br>
+IPC 2222 <br>
+IPC 2221 <br>
+
 = Revision History =
 October 21 2017: Started Tracking Revision History
