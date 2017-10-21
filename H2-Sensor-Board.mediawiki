@@ -1,3 +1,6 @@
+= Board =
+Link to H2 Sensor Board Eagle [https://github.com/UAlberta-EcoCar/H2-Sensor-Board-2017-2018 files].
+
 = Pinout =
 
 {| class="wikitable"
@@ -86,3 +89,9 @@
 |6
 |GND
 |}
+
+= Hydrogen Sensor =
+Board uses a [https://www.sparkfun.com/products/10916 MQ-8] Hydrogen Gas sensor. It can detect hydrogen gas from 100-10000ppm. Sparkfun has a link to the datasheet and a wiring example.
+
+= Revision History =
+Fall 2017: Started documentation for new board
