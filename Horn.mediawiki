@@ -1,5 +1,19 @@
 = Horn =
 
 == Horn Specifications ==
+Horn was purchased from Amazon ([https://www.amazon.ca/dp/B06Y1WJV8G link]) <br>
+MOCCO BBABDNX-AMA-QC00740 <br>
+[[images/Horn/horn.PNG]] <br>
+Mass: 181 g <br>
+Volume: 115 dB <br>
+Voltage: 12 V <br>
+Current: 3.5 A <br>
+Power: 20 W <br>
+Frequency: 510 Hz <br>
+
+== PCB for Controlling Horn ==
 
 == Horn Testing ==
+
+= Revision History =
+October 21 2017: Added link to Horn on Amazon
