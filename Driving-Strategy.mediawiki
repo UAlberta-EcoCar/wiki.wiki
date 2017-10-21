@@ -1,12 +1,12 @@
-# Intro
+= Intro =
 Driving strategy greatly impacts fuel efficiency. This page will eventually be a well organized list of compiled research on efficient driving strategies. For now, it will be a list of Reegan's random notes.
 
-# links
+= links =
 [https://en.wikipedia.org/wiki/Energy-efficient_driving Wikipedia Energy Efficient Driving]
 
-# Cruising
+= Cruising =
 
-# Pulse and Glide
+= Pulse and Glide =
 [https://en.wikipedia.org/wiki/Bang%E2%80%93bang_control Bang Bang Control]
 [https://theses.lib.vt.edu/theses/available/etd-09172009-234744/unrestricted/ETD_PhD_Dissertation_Jeongwoo_Lee.pdf Thesis on Pulse and Glide]
 [http://www.autospeed.com/cms/article.html?&A=112611 Brake Specific Fuel Consumption]
