@@ -229,7 +229,7 @@ When higher current is required for powering equipment via a board you can use t
 |- 
 !Manufacturer Number
 !Digikey number
-!mating connector
+!Mating connector
 !Crimp
 |-
 | 1-770966-0
