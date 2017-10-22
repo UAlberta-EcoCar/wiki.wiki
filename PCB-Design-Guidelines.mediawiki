@@ -222,7 +222,7 @@ We use RJ 11 (6P6C) connectors for routing power directly to boards.
 | [https://github.com/UAlberta-EcoCar/Standard-Eagle-Libraries/blob/master/5555140-6%20RJ11.lbr link]
 |}
 The following is the standard pin-out for the team. (Note: Ryan previously messed up the eagle part :) This has been fixed as of May 9 2017 and the pin-out has changed from 2016. Be careful using older boards) <br>
-[[images/RJ11_Pinout.PNG]]
+[[images/RJ11_Pinout.PNG]
 
 When higher current is required for powering equipment via a board you can use this two pin connector on board, it's part of the standard eagle libraries. 
 {| class="wikitable"
@@ -237,6 +237,7 @@ When higher current is required for powering equipment via a board you can use t
 |[https://www.digikey.ca/product-detail/en/te-connectivity-amp-connectors/172165-1/A25587-ND/333001 A25587-ND]
 |[https://www.digikey.ca/product-detail/en/te-connectivity-amp-connectors/770904-1/A25684CT-ND/409446 A25684CT-ND]
 |}
+UPLOAD IMAGE FOR EAGLE PART
 == Fuse Holders ==
 These are the smallest fuses I could find on Digikey.
 {| class="wikitable"
