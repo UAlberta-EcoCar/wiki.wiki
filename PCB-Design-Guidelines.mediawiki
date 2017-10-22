@@ -223,14 +223,19 @@ We use RJ 11 (6P6C) connectors for routing power directly to boards.
 |}
 The following is the standard pin-out for the team. (Note: Ryan previously messed up the eagle part :) This has been fixed as of May 9 2017 and the pin-out has changed from 2016. Be careful using older boards) <br>
 [[images/RJ11_Pinout.PNG]]
-When higher current is required you can use this two pin connector 
+
+When higher current is required you can use this two pin connector on board
 {| class="wikitable"
 |- 
 !Manufacturer Number
-! Digikey number
+!Digikey number
+!mating connector
+!Crimp
 |-
 | 1-770966-0
 | [https://www.digikey.ca/product-detail/en/te-connectivity-amp-connectors/1-770966-0/A32471-ND/697059]
+|[https://www.digikey.ca/product-detail/en/te-connectivity-amp-connectors/172165-1/A25587-ND/333001]
+|[https://www.digikey.ca/product-detail/en/te-connectivity-amp-connectors/172165-1/A25587-ND/333001]
 |}
 == Fuse Holders ==
 These are the smallest fuses I could find on Digikey.
