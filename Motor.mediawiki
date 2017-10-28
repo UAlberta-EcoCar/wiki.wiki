@@ -21,7 +21,7 @@
 |HA
 |-
 |Black
-|-'ve
+| -'ve
 |-
 |Yellow
 |HC
@@ -30,7 +30,7 @@
 |HB
 |-
 |Red
-|+
+| +
 |}
 
 == Motor Selection Details ==
