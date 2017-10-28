@@ -1,6 +1,38 @@
 = Motor =
 == Motor Details ==
 
+{| class="wikitable"
+!colspan="6"|Power Cable
+|-
+|Red
+|A
+|-
+|Blue
+|B
+|-
+|Black
+|C
+|}
+
+{| class="wikitable"
+!colspan="6"|Encoder Cable
+|-
+|Green
+|HA
+|-
+|Black
+|-'ve
+|-
+|Yellow
+|HC
+|-
+|White
+|HB
+|-
+|Red
+|+
+|}
+
 == Motor Selection Details ==
 
 
