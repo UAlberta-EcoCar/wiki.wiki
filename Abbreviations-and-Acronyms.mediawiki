@@ -10,3 +10,5 @@ PCB = Printed Circuit Board
 == Components ==
 MOSFET = Metal Oxide Field Effect Transistor
 = Mechanical =
+CFD = Computational Fluid Dynamics
+FEA = Finite Element Analysis
