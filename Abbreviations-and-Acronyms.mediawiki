@@ -8,7 +8,7 @@ Recirc = Hydrogen Recirculation <br>
 = Electrical =
 PCB = Printed Circuit Board
 == Components ==
-MOSFET = Metal Oxide Field Effect Transistor
+MOSFET = Metal Oxide Field Effect Transistor <br>
 = Mechanical =
-CFD = Computational Fluid Dynamics
-FEA = Finite Element Analysis
+CFD = Computational Fluid Dynamics <br>
+FEA = Finite Element Analysis <br>
