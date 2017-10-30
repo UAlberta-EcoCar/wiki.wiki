@@ -35,6 +35,12 @@
 
 == Motor Selection Details ==
 
-
+== Motor Testing ==
+=== Inertia Dynamometer ===
+An inertia dynamometer uses a flywheel with a known moment of inertia to measure the acceleration profile of the motor. <br>
+Insert details here about our inertia dynamometer <br>
+=== Constant Force Dynamometer ===
+Inertia dynamometers don't allow for steady state testing. <br>
+Insert details about our jerry rigged electric motor/generator dynamometer here <br>
 = Revision History =
 October 21 2017: Made initial document
