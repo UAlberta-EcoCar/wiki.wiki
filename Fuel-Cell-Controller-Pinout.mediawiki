@@ -111,36 +111,10 @@
 |GND
 |}
 
-{| class="wikitable"
-!colspan="6"|Ethernet 5: Mass Flow Connector
-|-
-|1
-|FC12V
-|-
-|2
-|OUTPUT
-|-
-|3
-|MASS_FLOW
-|-
-|4
-|
-|-
-|5
-|
-|-
-|6
-|
-|-
-|7
-|
-|-
-|8
-|GND
-|}
+
 
 {| class="wikitable"
-!colspan="6"|Ethernet 6: H2 Sensor Board
+!colspan="6"|Ethernet 5: H2 Sensor Board
 |-
 |1
 |STOP
@@ -168,7 +142,7 @@
 |}
 
 {| class="wikitable"
-!colspan="6"|Ethernet 7: Fans 1
+!colspan="6"|Ethernet 6: Fans 1
 |-
 |1
 |FANS_SWITCH_1
@@ -196,7 +170,7 @@
 |}
 
 {| class="wikitable"
-!colspan="6"|Ethernet 8: Fans 2
+!colspan="6"|Ethernet 7: Fans 2
 |-
 |1
 |FANS_SWITCH_3
@@ -224,7 +198,7 @@
 |}
 
 {| class="wikitable"
-!colspan="6"|Ethernet 9: Valves
+!colspan="6"|Ethernet 8: Valves
 |-
 !colspan="6"|12V Outputs for driving valves, solenoids, etc.
 |-
@@ -299,4 +273,97 @@
 |-
 |6
 |GND
+|}
+
+{| class="wikitable"
+!colspan="6"|RS-232 1: Mass Flow Connector
+|-
+|1
+|
+|-
+|2
+|
+|-
+|3
+|
+|-
+|4
+|
+|-
+|5
+|
+|-
+|6
+|
+|-
+|7
+|
+|-
+|8
+|
+|-
+|9
+|
+|}
+
+{| class="wikitable"
+!colspan="6"|RS-232 2: Motor Controller
+|-
+|1
+|
+|-
+|2
+|
+|-
+|3
+|
+|-
+|4
+|
+|-
+|5
+|
+|-
+|6
+|
+|-
+|7
+|
+|-
+|8
+|
+|-
+|9
+|
+|}
+
+{| class="wikitable"
+!colspan="6"|RS-232 3: Unused
+|-
+|1
+|
+|-
+|2
+|
+|-
+|3
+|
+|-
+|4
+|
+|-
+|5
+|
+|-
+|6
+|
+|-
+|7
+|
+|-
+|8
+|
+|-
+|9
+|
 |}
