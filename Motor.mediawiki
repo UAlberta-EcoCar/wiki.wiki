@@ -4,6 +4,10 @@
 {| class="wikitable"
 !colspan="6"|Power Cable
 |-
+|Wire Colour
+|Label
+|RoboTeq Pin
+|-
 |Red
 |A
 |U
