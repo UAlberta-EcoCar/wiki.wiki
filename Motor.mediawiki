@@ -6,12 +6,15 @@
 |-
 |Red
 |A
+|U
 |-
 |Blue
 |B
+|V
 |-
 |Black
 |C
+|W
 |}
 
 {| class="wikitable"
