@@ -227,6 +227,7 @@
 |GND
 |}
 
+
 {| class="wikitable"
 !colspan="6"|6P6C 1: FC Power
 |-
@@ -275,6 +276,7 @@
 |GND
 |}
 
+
 {| class="wikitable"
 !colspan="6"|RS-232 1: Mass Flow Connector
 |-
@@ -313,16 +315,16 @@
 |
 |-
 |2
-|
+|TO_MOTOR
 |-
 |3
-|
+|FROM_MOTOR
 |-
 |4
 |
 |-
 |5
-|
+|GND
 |-
 |6
 |
