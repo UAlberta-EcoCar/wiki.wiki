@@ -227,7 +227,6 @@
 |GND
 |}
 
-
 {| class="wikitable"
 !colspan="6"|6P6C 1: FC Power
 |-
@@ -275,7 +274,6 @@
 |6
 |GND
 |}
-
 
 {| class="wikitable"
 !colspan="6"|RS-232 1: Mass Flow Connector
@@ -325,37 +323,6 @@
 |-
 |5
 |GND
-|-
-|6
-|
-|-
-|7
-|
-|-
-|8
-|
-|-
-|9
-|
-|}
-
-{| class="wikitable"
-!colspan="6"|RS-232 3: Unused
-|-
-|1
-|
-|-
-|2
-|
-|-
-|3
-|
-|-
-|4
-|
-|-
-|5
-|
 |-
 |6
 |
