@@ -192,19 +192,19 @@ I read this [https://www.microsemi.com/document-portal/doc_view/14650-how-to-sel
 ! Eagle Part
 ! Note
 |-
-| 3.3vV
+| 3.3 V
 | [https://www.digikey.ca/product-detail/en/bourns-inc/CD143A-SR3.3/CD143A-SR3.3CT-ND/1630598 CD143A-SR3.3CT-ND ]
-| 
+| [https://github.com/UAlberta-EcoCar/Standard-Eagle-Libraries/blob/master/3_3V%20TVS.lbr eagle part]
 | This protects the power rails as well as 2 signals.
 |-
 | 5 V
 | [https://www.digikey.ca/product-detail/en/comchip-technology/CPDT-5V0-HF/641-1198-1-ND/1559159 641-1198-1-ND ]
-|
+| [https://github.com/UAlberta-EcoCar/Standard-Eagle-Libraries/blob/master/5V%20TVS.lbr eagle part]
 | Is actually 2 diodes.
 |-
 | 12 V
 | [https://www.digikey.ca/product-detail/en/vishay-semiconductor-diodes-division/P6KE15A-E3-54/P6KE15A-E3-54GICT-ND/2880346 P6KE15A-E3/54GICT-ND ]
-|
+| [https://github.com/UAlberta-EcoCar/Standard-Eagle-Libraries/blob/master/12V%20TVS.lbr eagle lbr]
 | Will NOT work with 12 V lead acid batteries, etc as breakdown voltage is only 12.8 V.
 |}
 
