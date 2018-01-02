@@ -55,10 +55,10 @@ Note about output buffer and enable being tied to ESTOP. <br>
 |MOTOR_RELAY
 |-
 |5
-|CHARGE_RELAY
+|START_RELAY
 |-
 |6
-|GND
+|CHARGE_RELAY
 |-
 |7
 |GND
@@ -316,16 +316,16 @@ Voltage divider circuit (include external adc) <br>
 |
 |-
 |2
-|
+|GND
 |-
 |3
-|
+|MASS_FLOW
 |-
 |4
-|
+|FC12V
 |-
 |5
-|
+|GND
 |-
 |6
 |
@@ -351,16 +351,16 @@ Signals are amplified by a (part #) rs 232 transiever. <br>
 |
 |-
 |2
-|
+|TO_MOTOR
 |-
 |3
-|
+|FROM_MOTOR
 |-
 |4
 |
 |-
 |5
-|
+|GND
 |-
 |6
 |
@@ -383,3 +383,4 @@ details here
 
 = Revision History = 
 November 28 2017: Started tracking revision history
+
