@@ -5,6 +5,7 @@ Link to H2 Sensor Board Eagle [https://github.com/UAlberta-EcoCar/H2-Sensor-Boar
 [[images/H2 Board/H2 Board Schematic.PNG]]
 
 = Pinout =
+Image here of board with callouts to all the connectors. <br>
 
 {| class="wikitable"
 !colspan="6"|Ethernet 1: Legacy Connector
@@ -40,7 +41,7 @@ Link to H2 Sensor Board Eagle [https://github.com/UAlberta-EcoCar/H2-Sensor-Boar
 {| class="wikitable"
 !colspan="6"|Ethernet 2: To New Controller
 |-
-!colspan="6"|For 2017/2018 System (Not implemented in current version of board)
+!colspan="6"|For Future 2017/2018 System Revision (Not implemented in current version of board)
 |-
 |1
 |STOP
@@ -70,7 +71,9 @@ Link to H2 Sensor Board Eagle [https://github.com/UAlberta-EcoCar/H2-Sensor-Boar
 |8
 |GND
 |}
-
+<br>
+As per competition rules, the sensor is powered by the auxillary battery via the Aux Power Connector.
+<br>
 {| class="wikitable"
 !colspan="6"|6P6C 1 Aux Power
 |-
@@ -94,8 +97,8 @@ Link to H2 Sensor Board Eagle [https://github.com/UAlberta-EcoCar/H2-Sensor-Boar
 |}
 
 = Hydrogen Sensor =
-Board uses a [https://www.sparkfun.com/products/10916 MQ-8] Hydrogen Gas sensor. It can detect hydrogen gas from 100-10000ppm. Sparkfun has a link to the datasheet and a wiring example. <br>
-
+Board uses a [https://www.sparkfun.com/products/10916 MQ-8] Hydrogen Gas sensor. It can detect hydrogen gas from 100-10000 ppm. Sparkfun has a link to the datasheet and a wiring example. <br>
+Rules for Shell EcoMarathon require that the sensor triggers shutdown at 1 % (10000 ppm). This sensor has suffient sensitivity <br>
 [[images/H2 Board/Sparkfun MQ-8 H2 Gas Sensor.jpg]] <br>
 
 
