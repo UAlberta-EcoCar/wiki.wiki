@@ -1,0 +1,9 @@
+= Steps for generating gerber files and ordering PCB's from SeeedStudio =
+# Run design rule check
+## Download SeeedStudio DRU file from GitHub<br> [[images/seeedinstructions/drc1.PNG]] <br>[https://github.com/UAlberta-EcoCar/EcoCar-Eagle-DRC-CAM Link to GitHub Repo] <br> <br> <br>[[images/seeedinstructions/drc2.PNG]] <br>
+## Open Board File
+## Click run DRC ("Tools" > "DRC...") <br> [[images/seeedinstructions/drc3.PNG]]
+## Load DRU file <br> [[images/seeedinstructions/drc4.PNG]] <br> [[images/seeedinstructions/drc5.PNG]]
+## Run the design rule check <br> [[images/seeedinstructions/drc6.PNG]]
+## Fix or approve errors
+# Generating Gerbers
