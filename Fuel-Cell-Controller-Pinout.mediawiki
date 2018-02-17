@@ -30,7 +30,7 @@ Give formula for converting reading here: <br>
 |
 |-
 |7
-|
+|GND
 |-
 |8
 |GND
