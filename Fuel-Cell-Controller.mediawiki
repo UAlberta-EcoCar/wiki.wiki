@@ -1,8 +1,28 @@
 = 2017-2018 Controller =
+== Details ==
+=== PCB Design ===
+[https://github.com/UAlberta-EcoCar/Fuel-Cell-Controller-2017-2018 Link to EAGLE files] <br>
+[https://google.ca Broken Link to Bill of Materials] <br>
+==== Pinout Lists ====
 [https://github.com/UAlberta-EcoCar/wiki/wiki/Fuel-Cell-Controller-Pinout Fuel Cell Controller Pinout] <br>
 [https://github.com/UAlberta-EcoCar/wiki/wiki/Connections-to-Nucleo-Board Connections to STM Nucleo Board] <br>
-[https://github.com/UAlberta-EcoCar/Fuel-Cell-Controller-2017-2018 Link to EAGLE files] <br>
+[https://github.com/UAlberta-EcoCar/wiki/wiki/Connecting-to-Fuel-Cell Connections to Fuel Cell] <br>
+==== On Board Devices ====
+BlueTooth <br>
+OpenLog <br>
+SHT Sensor <br>
+RTC <br>
+==== Other Design Notes ====
+[https://github.com/UAlberta-EcoCar/wiki/wiki/ESD-Protection ESD Protection] <br>
+[https://github.com/UAlberta-EcoCar/wiki/wiki/Connector-Symmetry Connector Symmetry] <br>
+
+=== Code ===
 [https://github.com/UAlberta-EcoCar/Fuel-Cell-Controller-2017-2018-code Link to Code] <br>
+
+== Operation Intructions ==
+[https://github.com/UAlberta-EcoCar/wiki/wiki/Fuel-Cell-Controller-Operation Link to Instructions]
+
+
 = 2016-2017 Controller =
 [https://github.com/UAlberta-EcoCar/Fuel-Cell-Controller-2016-2017 Link to 2016-2017 System] <br>
 = 2015-2016 Controller =

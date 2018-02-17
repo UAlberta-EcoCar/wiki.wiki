@@ -1,4 +1,13 @@
 = Fuel Cell Controller Pinout =
+Put a image of fuel cell controller here with callouts to all the connectors. <br>
+
+== Pressure Gauges ==
+Details on pressure gauge reading circuit here <br>
+Pressure guages output a signal that ranges from 0 to 5 V. In order to read the pressure on a 3.3 V ADC, a voltage divider is used to scale the voltage to 0 to 3.3 V. <br>
+The voltage divider circuit used is shown below: <br>
+<br>
+Give formula for converting reading here: <br>
+<br>
 {| class="wikitable"
 !colspan="6"|Ethernet 1: Pressure Gauges
 |-
@@ -21,12 +30,15 @@
 |
 |-
 |7
-|
+|GND
 |-
 |8
 |GND
 |}
-
+<br>
+== Relay Board Connections ==
+=== Relay Signals ===
+Note about output buffer and enable being tied to ESTOP. <br>
 {| class="wikitable"
 !colspan="6"|Ethernet 2: Relay Board 1
 |-
@@ -43,10 +55,10 @@
 |MOTOR_RELAY
 |-
 |5
-|CHARGE_RELAY
+|START_RELAY
 |-
 |6
-|GND
+|CHARGE_RELAY
 |-
 |7
 |GND
@@ -54,7 +66,7 @@
 |8
 |GND
 |}
-
+=== Fuel Cell Data ===
 {| class="wikitable"
 !colspan="6"|Ethernet 3: Relay Board 2
 |-
@@ -83,6 +95,9 @@
 |GND
 |}
 
+== Temperature Sensors ==
+Details about voltage divider and thermistor circuit. <br>
+Thermistor conversion table for FCTEMP_1 and FCTEMP_2. <br>
 {| class="wikitable"
 !colspan="6"|Ethernet 4: Temperature Sensors
 |-
@@ -110,9 +125,11 @@
 |8
 |GND
 |}
-
-
-
+<br>
+== H2 Sensor Board ==
+The hydrogen sensor board details. <br>
+Note about legacy connector adapter. <br>
+Note about signal being inverter before connecting to output buffers. <br>
 {| class="wikitable"
 !colspan="6"|Ethernet 5: H2 Sensor Board
 |-
@@ -141,6 +158,10 @@
 |GND
 |}
 
+== Cooling Fans ==
+link to wikipedia article about PWM. <br>
+link to using tachometers. <br>
+fan power driving circuit and isolation. <br>
 {| class="wikitable"
 !colspan="6"|Ethernet 6: Fans 1
 |-
@@ -163,7 +184,7 @@
 |PWM_2
 |-
 |7
-|
+|GND
 |-
 |8
 |GND
@@ -196,7 +217,10 @@
 |8
 |GND
 |}
+<br>
 
+== Valves ==
+Valve driving and isolation circuit <br>
 {| class="wikitable"
 !colspan="6"|Ethernet 8: Valves
 |-
@@ -227,6 +251,8 @@
 |GND
 |}
 
+== Power Connectors ==
+Two different power connectors bla bla bla. <br>
 {| class="wikitable"
 !colspan="6"|6P6C 1: FC Power
 |-
@@ -250,7 +276,9 @@
 |6
 |GND
 |}
-
+<br>
+List of everything powered by each signal. <br>
+<br>
 {| class="wikitable"
 !colspan="6"|6P6V 2: Aux Power
 |-
@@ -274,7 +302,13 @@
 |6
 |GND
 |}
-
+<br>
+list of everything powered by each sensor. <br>
+<br>
+== Mass Flow Meter ==
+Mas flow meter part number: <br>
+Note that the flow meter is read by an external ADC on a board (part #). <br>
+Voltage divider circuit (include external adc) <br>
 {| class="wikitable"
 !colspan="6"|RS-232 1: Mass Flow Connector
 |-
@@ -282,16 +316,16 @@
 |
 |-
 |2
-|
+|GND
 |-
 |3
-|
+|MASS_FLOW
 |-
 |4
-|
+|FC12V
 |-
 |5
-|
+|GND
 |-
 |6
 |
@@ -306,6 +340,10 @@
 |
 |}
 
+== Motor Controller ==
+The fuel cell controller is equiped with an rs 232 port that can communicate with the motor controller. <br>
+This allows for more advance fuel cell control based on motor requirements. <br>
+Signals are amplified by a (part #) rs 232 transiever. <br>
 {| class="wikitable"
 !colspan="6"|RS-232 2: Motor Controller
 |-
@@ -313,16 +351,16 @@
 |
 |-
 |2
-|
+|TO_MOTOR
 |-
 |3
-|
+|FROM_MOTOR
 |-
 |4
 |
 |-
 |5
-|
+|GND
 |-
 |6
 |
@@ -337,33 +375,12 @@
 |
 |}
 
-{| class="wikitable"
-!colspan="6"|RS-232 3: Unused
-|-
-|1
-|
-|-
-|2
-|
-|-
-|3
-|
-|-
-|4
-|
-|-
-|5
-|
-|-
-|6
-|
-|-
-|7
-|
-|-
-|8
-|
-|-
-|9
-|
-|}
+== FTDI ==
+USB connection <br>
+
+== Extra ADC Screw Terminals ==
+details here
+
+= Revision History = 
+November 28 2017: Started tracking revision history
+
