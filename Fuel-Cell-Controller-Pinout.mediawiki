@@ -184,7 +184,7 @@ fan power driving circuit and isolation. <br>
 |PWM_2
 |-
 |7
-|
+|GND
 |-
 |8
 |GND
