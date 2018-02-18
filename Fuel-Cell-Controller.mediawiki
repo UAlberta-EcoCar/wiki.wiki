@@ -1,4 +1,5 @@
 = 2017-2018 Controller =
+[[images\2018FCC_almost_assembled.jpg]]
 == Details ==
 === PCB Design ===
 [https://github.com/UAlberta-EcoCar/Fuel-Cell-Controller-2017-2018 Link to EAGLE files] <br>
