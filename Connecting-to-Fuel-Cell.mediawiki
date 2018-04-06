@@ -266,7 +266,7 @@ Warning Numbering of Fans Might Be Wrong <br>
 |1
 |Green Stripe
 |PWR1
-|9
+|20
 |
 |-
 |FANS 1
@@ -287,7 +287,7 @@ Warning Numbering of Fans Might Be Wrong <br>
 |4
 |Blue
 |PWR2
-|20
+|9
 |
 |-
 |FANS 1
