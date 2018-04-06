@@ -107,7 +107,40 @@ Digikey Part #: A101904-ND <br>
 |8
 |Black
 |-
-
+|
+|
+|
+|
+|
+|-
+|Fans 1
+|1
+|Green Stripe
+|FANS_SWITCH_1
+|9
+|Purple
+|-
+|Fans 1
+|3
+|Orange Stripe
+|PWM_1
+|18
+|Purple
+|-
+|-
+|Fans 1
+|2
+|Green
+|TACH_1
+|19
+|Grey
+|-
+|Fans 1
+|7
+|Brown Stripe
+|GND
+|14
+|Black
 |}
 
 = Alice =
@@ -319,38 +352,4 @@ Warning Numbering of Fans Might Be Wrong <br>
 |
 |
 |-
-|
-|
-|
-|
-|
-|-
-|Fans 1
-|1
-|Green Stripe
-|FANS_SWITCH_1
-|9
-|Purple
-|-
-|Fans 1
-|3
-|Orange Stripe
-|PWM_1
-|18
-|Purple
-|-
-|-
-|Fans 1
-|2
-|Green
-|TACH_1
-|19
-|Grey
-|-
-|Fans 1
-|7
-|Brown Stripe
-|GND
-|14
-|Black
 |}
