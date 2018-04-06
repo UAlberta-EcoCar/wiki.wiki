@@ -1,8 +1,12 @@
 = Sofie =
 == Fuel Cell Enclosure ==
-[[images/FC_Pinout/Sofie.png]]
+[[images/FC_Pinout/Sofie.png]] <br>
+Digikey Part #: A1350-ND <br>
+Digikey Part #: A1354-ND <br>
+Digikey Part #: A101903-ND <br>
+Digikey Part #: A101904-ND <br>
 == Ethernet ==
-[[images/FC_Pinout/Ethernet.png]]
+[[images/FC_Pinout/Ethernet.png]] <br>
 == Pinouts ==
 {| class="wikitable"
 !colspan="6"|Connector A
