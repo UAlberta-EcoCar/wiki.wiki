@@ -214,6 +214,47 @@ Warning Numbering of Fans Might Be Wrong <br>
 |24
 |
 |-
+
+|}
+
+{| class="wikitable"
+!colspan="6"|Connector B
+|-
+|'''Ethernet Connector'''
+|'''Ethernet Pin'''
+|'''Ethernet Wire Colour'''
+|'''Name'''
+|'''FC Pin'''
+|'''Connector Wire Colour'''
+|-
+|Valves
+|1
+|
+|SUPPLY_VALVE
+|
+|
+|-
+|Valves
+|2
+|
+|GND
+|
+|
+|-
+|Valves
+|3
+|
+|PURGE_VALVE
+|
+|
+|-
+|Valves
+|4
+|
+|GND
+|
+|
+|-
 |
 |
 |
@@ -308,46 +349,6 @@ Warning Numbering of Fans Might Be Wrong <br>
 |FANS 2
 |6
 |Orange
-|GND
-|
-|
-|-
-|}
-
-{| class="wikitable"
-!colspan="6"|Connector B
-|-
-|'''Ethernet Connector'''
-|'''Ethernet Pin'''
-|'''Ethernet Wire Colour'''
-|'''Name'''
-|'''FC Pin'''
-|'''Connector Wire Colour'''
-|-
-|Valves
-|1
-|
-|SUPPLY_VALVE
-|
-|
-|-
-|Valves
-|2
-|
-|GND
-|
-|
-|-
-|Valves
-|3
-|
-|PURGE_VALVE
-|
-|
-|-
-|Valves
-|4
-|
 |GND
 |
 |
