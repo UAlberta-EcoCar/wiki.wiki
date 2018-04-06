@@ -266,56 +266,56 @@ Warning Numbering of Fans Might Be Wrong <br>
 |1
 |Green Stripe
 |PWR1
-|
+|9
 |
 |-
 |FANS 1
 |2
 |Green
 |TACH1
-|
+|17
 |
 |-
 |FANS 1
 |3
 |Orange Stripe
 |PWM1
-|
+|12
 |
 |-
 |FANS 1
 |4
 |Blue
 |PWR2
-|
+|20
 |
 |-
 |FANS 1
 |5
 |Blue Stripe
 |TACH2
-|
+|13
 |
 |-
 |FANS 1
 |6
 |Orange
 |PWM2
-|
+|16
 |
 |-
 |FANS 1
 |7
 |Brown Stripe
 |GND
-|
+|24
 |
 |-
 |FANS 1
 |8
 |Brown Stripe
 |GND
-|
+|24
 |
 |-
 |
