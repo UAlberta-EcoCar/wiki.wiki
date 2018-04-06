@@ -161,21 +161,21 @@ Digikey Part #: A101904-ND <br>
 |1
 |Green Stripe
 |FCTEMP1
-|
+|10
 |
 |-
 |Temperature
 |2
 |Green
 |FCTEMP2
-|
+|12
 |
 |-
 |Temperature
 |8
 |Brown
 |GND
-|
+|11 & 13
 |
 |-
 |
@@ -189,28 +189,28 @@ Digikey Part #: A101904-ND <br>
 |1
 |Green Stripe
 |FC12V
-|
+|21
 |
 |-
 |Pressure
 |2
 |Green
 |FCPRES
-|
+|23
 |
 |-
 |Pressure
 |3
 |Orange Stripe
 |Other FCPRES Signal (S-)
-|
+|22
 |
 |-
 |Pressure
 |8
 |Brown
 |GND
-|
+|24
 |
 |-
 |
