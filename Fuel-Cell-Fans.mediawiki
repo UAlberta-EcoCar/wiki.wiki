@@ -1,0 +1,9 @@
+= Sofie = <br>
+Sofie uses a [https://www.digikey.com/product-detail/en/orion-fans/OD8038-12HBVXC10A/1053-1269-ND/2621174 OD8038-12HBVXC10A] Fan. <br>
+[[images/Fans/SofieFan.PNG]] <br>
+
+= Alice =
+Alice uses three [https://www.digikey.ca/product-detail/en/delta-electronics/PFC0812DE-SP07/603-1167-ND/1850536 PFC0812DE-SP07] Fans. <br>
+[[images/Fans/AliceFan1.PNG]] <br>
+[[images/Fans/AliceFan2.PNG]] <br>
+[[images/Fans/AliceFan3.PNG]] <br>
