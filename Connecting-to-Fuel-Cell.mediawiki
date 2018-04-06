@@ -145,6 +145,7 @@ Digikey Part #: A101904-ND <br>
 
 = Alice =
 == Fuel Cell Enclosure ==
+Warning Numbering of Fans Might Be Wrong <br>
 [[images/FC_Pinout/Alice.png]] <br>
 == Pinouts ==
 {| class="wikitable"
