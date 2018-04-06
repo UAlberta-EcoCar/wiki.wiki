@@ -1,4 +1,4 @@
-= Sofie = <br>
+= Sofie = 
 Sofie uses a [https://www.digikey.com/product-detail/en/orion-fans/OD8038-12HBVXC10A/1053-1269-ND/2621174 OD8038-12HBVXC10A] Fan. <br>
 [[images/Fans/SofieFan.PNG]] <br>
 
