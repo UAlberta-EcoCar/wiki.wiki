@@ -329,28 +329,28 @@ Warning Numbering of Fans Might Be Wrong <br>
 |1
 |Green Stripe
 |PWR3
-|
+|21
 |
 |-
 |FANS 2
 |2
 |Green
 |TACH3
-|
+|23?
 |
 |-
 |FANS 2
 |3
 |Orange Stripe
 |PWM3
-|
+|22
 |
 |-
 |FANS 2
 |6
 |Orange
 |GND
-|
+|15
 |
 |-
 |}
