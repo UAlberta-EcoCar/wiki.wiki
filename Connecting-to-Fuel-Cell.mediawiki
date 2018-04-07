@@ -243,7 +243,7 @@ Warning Numbering of Fans Might Be Wrong <br>
 |-
 |Valves
 |3
-|Orange
+|Orange Stripe
 |PURGE_VALVE
 |7
 |
