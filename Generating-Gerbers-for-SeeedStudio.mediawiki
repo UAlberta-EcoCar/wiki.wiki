@@ -1,0 +1,20 @@
+= Steps for generating gerber files and ordering PCB's from SeeedStudio =
+# Run design rule check
+## Download SeeedStudio DRU file from GitHub<br> [[images/seeedinstructions/drc1.PNG]] <br>[https://github.com/UAlberta-EcoCar/EcoCar-Eagle-DRC-CAM Link to GitHub Repo] <br> <br> <br>[[images/seeedinstructions/drc2.PNG]] <br>
+## Open Board File
+## Click run DRC ("Tools" > "DRC...") <br> [[images/seeedinstructions/drc3.PNG]]
+## Load DRU file <br> [[images/seeedinstructions/drc4.PNG]] <br> [[images/seeedinstructions/drc5.PNG]]
+## Run the design rule check <br> [[images/seeedinstructions/drc6.PNG]]
+## Fix or approve errors
+# Generating Gerbers
+## Open Board File <br> [[images/seeedinstructions/gr1.PNG]] <br>
+## Open CAM Processor ("File" > "CAM Processor...") <br>
+## Click "Load Job File" > "Open CAM File..." <br> [[images/seeedinstructions/gr2.PNG]] <br>
+## Open "Seeed_Gerber_Generator_2-layer.cam" (Downloaded from same Github repo as DRU file) <br> [[images/seeedinstructions/gr3.PNG]] <br>
+## Default settings should be good
+## Click "Process Job" <br> [[images/seeedinstructions/gr4.PNG]] <br>
+## Make a New Folder <br> [[images/seeedinstructions/gr5.PNG]] <br>
+## If your computer is as slow as mine things will freeze for a while...
+## YAY! <br> [[images/seeedinstructions/gr6.PNG]] <br>
+## Open the new folder
+## Send all files to zip folder <br> [[images/seeedinstructions/gr7.PNG]] <br>
