@@ -1,0 +1,27 @@
+
+==Importance of Temperature and Humidity in a Proton Exchange Membrane Fuel Cell (PEMFC)==
+Both temperature and humidity play a large role in a PEMFC. They work together, so we can’t consider a PEMFC’s temperature independent from its humidity as they have an inverse relationship. A high temperature will dry out the Membrane Electrode Assembly (MEA) and a low temperature will let humidity get too high and cause what is termed flooding in the fuel cell.
+
+[File:importance-of-temperature-and-humidity.jpg|center|Fig. 1 Example of PEMFC]
+
+Considering temperature on its own, a high temperature increases reaction rate within the fuel cell at the Gas Diffusion Layers (GDLs) which are actually just catalysts to separate the proton from the electron in a hydrogen atom1. The Anode Catalyst is usually platinum3. This allows us to draw more current from the fuel cell and thus more power, but it decreases the efficiency of the fuel cell2. (I couldn’t figure out why) However, a high temperature will damage the fuel cell; decreasing stack life. Excessively high temperatures will permanently damage the cell, which is why there are Solid Oxide and Molten Carbonate Fuel Cells (SOFC and MCFC respectively) that can operate at higher temperatures because of the materials used. In PEMFCs the MEA is usually Nafion4 or other fluorosulphanate ionomers because of their chemical resistance, strength, ability to be made into very thin films, and because they can absorb large quantities of water (more on that in the humidity paragraph). In conclusion, if you want that extra bit of power from the fuel cell because you have a need for speed, just turn your fuel cell’s coolant system off. Just know that it will be at the expense of losing that fuel cell. It’s like a fuel cell’s nitrous!! Anyways… a low temperature will cause flooding in the fuel cell5 which will decrease the cell’s performance (again more on that in the humidity paragraph).
+
+Consequently, a balance temperature must be found. In addition to these physical limiting factors, it must also be considered that too low of an operating temperature relative to the environment will make waste heat disposal difficult6, costing more energy to dispose of the waste heat which is an unwanted and avoidable loss.
+
+Humidity is a similar case; higher humidity will allow for greater power output from the fuel cell and lower humidity will decrease the cell’s performance. This is due to the Nafion MEA. The more well hydrated the Nafion is, the easier it is for the hydrogen ions to pass through it4. Lowering the humidity will lower the conductivity approximately linearly in relation4 and thus the fuel cell won’t be able to give as much power. However, too high a humidity and the MEA will undergo what is known as flooding5. Liquid water forms within the pores of the MEA and blocks the transfer of the hydrogen ions. Less hydrogen ions able to go through the membrane at one time: less power. Flooding is usually reversible, but in some cases, it could be a permanent decrease in performance.
+
+===Summary===
+Long story short a high temperature gives more power, less efficiency, and the possibility to damage the fuel cell. Low temperature gives more efficiency, less power, and may increase energy cost for waste heat removal. Low humidity decreases cell power output. High humidity increases cell power output but has the potential for flooding. PEMFCs will usually operate in the range of 60 to 90 degrees Celsius. 
+
+===References===
+https://www.youtube.com/watch?v=_MsG9REFN3s
+
+http://www.fuelcell.no/principle_fctheory_eng.htm
+
+https://en.wikipedia.org/wiki/Proton-exchange_membrane_fuel_cell
+
+http://www.lth.se/fileadmin/ht/Kurser/TFRF05/Chapter_4.pdf
+
+http://jes.ecsdl.org/content/163/3/F150.full
+
+https://web.anl.gov/PCS/acsfuel/preprint%20archive/Files/44_4_NEW%20ORLEANS_08-99_0977.pdf
