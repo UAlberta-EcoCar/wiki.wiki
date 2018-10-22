@@ -10,13 +10,13 @@ Below is a basic overview of the steps involved in the electrolysis of water:
 
 * Water reacts at the anode to form Oxygen and positively charged Hydrogen ions (Protons).
 
-<div class="center" style="width: auto; margin-left: auto; margin-right: auto;"> 2H<sub>2</sub>O --> O<sub>2</sub> + 4H<sup>+</sup> + 4e<sup>-</sup> </div>
+**2H<sub>2</sub>O --> O<sub>2</sub> + 4H<sup>+</sup> + 4e<sup>-</sup>
 
-* The electrons flow through an external circuit and the hydrogen ions selectively move across the membrane to the cathode (see image 1)
+* The electrons flow through an external circuit and the hydrogen ions selectively move across the membrane to the cathode 
 
 * At the cathode, Hydrogen ions combine with the electrons from the external circuit to form hydrogen gas.
 
-<div class="center" style="width: auto; margin-left: auto; margin-right: auto;"> 4H<sup>+</sup> + 4e<sup>-</sup> --> 2H<sub>2</sub> </div>
+**4H<sup>+</sup> + 4e<sup>-</sup> --> 2H<sub>2</sub>
 
 [[images/Commercial-Production-of-Hydrogen.png]]
 
