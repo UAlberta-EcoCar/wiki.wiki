@@ -1,0 +1,30 @@
+===Overview===
+A Cell voltage monitoring system (CVM) is an essential part of a fuel cell system because it can identify problems which not only limit the performance of the stack but and can cause permanent damage to the fuel cell system if appropriate measures are not taken. The purpose of the CVM system is to measure the voltage being produced by each individual cell along the stack. It can identify if one cell is producing less voltage than expected and make a decision on what measures should be taken to correct the issue. In most cases the decline in voltage is the result of a reactant supply shortage. This means that the cell is not receiving sufficient hydrogen or air to produce the required amount of electricity. The typical solution to the supply shortage is called a purge which is where excess gas is pumped through the system to flush out any inert gases or water. However, these purges can be costly as they consume hydrogen which would otherwise be used as fuel. Ideally, the CVM system can determine the precise minimum amount of hydrogen to be used in the purge making the cell more fuel efficient.
+
+===Causes of Supply Shortages===
+The shortage of hydrogen or air in the a certain cell is known as a fuel starvation scenario. This is usually caused by one of two issues. First, water droplets may form in the supply line blocking the path of hydrogen and/or air and preventing it from reaching the cells. For our model of fuel cell, the air is drawn through the stack by a fan mounted on the enclosure so unless it is being blocked or covered, it is unlikely that air shortage is the problem. More likely water droplets or inert gases (i.e. nitrogen) are preventing hydrogen from reaching one or more cells. Inert gas buildups, also known as “plugs” are simply a result of not purging frequently enough. The best way to prevent water buildup is to keep the temperature of the cell consistent as large drops in temperature of the cell can cause water to condense and will require a purge. The moisture content of the hydrogen and air entering the stack must also be monitored to prevent water droplets from forming. If the CVM system notices an abnormal drop in the production of one of the fuel cells, it will initiate the purging process. If this system malfunctions and does not identify a fuel starvation scenario, rapid, irreversible damage may occur.
+
+===Purging===
+While purging is a necessary function of a fuel cell system, each purge cycle wastes hydrogen that could otherwise be used as fuel. That is why the accuracy of the CVM system can greatly impact fuel efficiency. Ideally the cell should be purged as little as possible and only when necessary but too little purging can cause damage to the cell. Each fuel cell is different and the best way to determine the optimal purge frequency is to test it thoroughly. The PAC-CAR II handbook recommends that a purge consist of multiple short pulses of approximately 5mg of hydrogen each as this is said to be more efficient than one long pulse. A purge will always be required upon starting up the fuel cell system to remove any condensation or hydrogen which diffused while the cell was idle. The Ballard manual recommends a purge fraction of 7% which means 7% of the total hydrogen in the fuel tank will be spent on purges. This is a fairly conservative number which allows the cells to last longer. 
+
+
+===Our CVM System===
+A commercially produced CVM system can easily cost upwards of $1000 which is why the Fuel Cell Team made one from scratch. Our CVM board receives voltage readings from each cell in the stack and since voltage accumulates and increases as you go from the bottom of the stack to the top, the voltage at a certain cell can be calculated using 
+Cell[top] - Cell[bottom] = Cell[top] 
+Where each term refers to the voltage reading from two consecutive cells in the stack. The most critical testing area is near the top of the stack as this will indicate the total voltage produced by the stack which is reflective of the health of the stack, and has implications for the entire fuel cell system.
+
+
+===List of Parts Used===
+
+
+
+===Potential Improvements=== 
+Currently 5 of the channels into the CVM board are not functional, this causes some inaccuracies in voltage readings closer to the top of the stack due to the fact that the voltage readings of each cell depend on the reading of the cell below it. However, the CVM system as a whole still functions well enough.  Better ADC’s could prevent this problem for future designs. 
+
+===Sources===
+
+Janusz, Alexander. Design of A Hydrogen Recirculation
+System for Ballard 1020ACS Fuel Cell Stack, 2016.
+ 
+Santin, Jean J. The World's most Fuel Efficient Vehicle: Design and Development of PAC-CAR II. vdf, Hochsch.-Verl. an der ETH, Zürich ; Singen, 2007.
+

@@ -1,0 +1,37 @@
+Hydrogen is the simplest and most abundant chemical element. This diatomic molecule at room
+temperature is a tasteless, colorless and odourless gas which has substantial energy content,
+readily reacting with oxygen to form water and heat.
+The amount of energy contained in H 2 enables it to be used as a fuel, almost effectively
+eliminating the amount of pollution caused by the burning of Hydrocarbons. The environmental
+friendliness of using hydrogen as a fuel encourages its production on a large scale.
+After a decade of intense work, direct electrolysis of liquid water is found to be the most viable
+method for large scale production of Hydrogen from non-fossil sources.
+Below is a basic overview of the steps involved in the electrolysis of water:
+
+* Water reacts at the anode to form Oxygen and positively charged Hydrogen ions
+(Protons).
+<div class="center" style="width: auto; margin-left: auto; margin-right: auto;"> 2H<sub>2</sub>O --> O<sub>2</sub> + 4H<sup>+</sup> + 4e<sup>-</sup> </div>
+
+* The electrons flow through an external circuit and the hydrogen ions selectively move
+across the membrane to the cathode (see image 1)
+
+* At the cathode, Hydrogen ions combine with the electrons from the external circuit to
+form hydrogen gas.
+
+<div class="center" style="width: auto; margin-left: auto; margin-right: auto;"> 4H<sup>+</sup> + 4e<sup>-</sup> --> 2H<sub>2</sub> </div>
+
+[[images/Commercial-Production-of-Hydrogen.png]]
+
+===Green House Gas Concerns from the Production of H<sub>2</sub>===
+Hydrogen generated from renewable sources of energy
+produce low specific Green house Gas (GHG) emissions
+compared to fossil fuels. Hydrogen powered fuel cell electric vehicles, FCEVs are also much
+more efficient than internal combustion engines. This results in a 90% lower distance-related
+GHG emission as compared to internal combustion engine vehicles running on fossil fuels (Shell
+H 2 study 2017).
+
+According to Hydrogen study article written by Shell: ‘a hydrogen consumption of around 10
+mln t of hydrogen (per year) has been estimated for the 113 mln FCEVs in 2050. If efficient
+petrol cars are superseded by FCEVs, this will lead to savings – depending on the petrol vehicle
+type (hybrid or petrol only) – of 38 to 68 mln t of petrol and over 190 mln t of traffic-related
+CO2 emissions in 2050.’
