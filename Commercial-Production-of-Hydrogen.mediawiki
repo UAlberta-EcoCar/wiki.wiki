@@ -8,15 +8,13 @@ After a decade of intense work, direct electrolysis of liquid water is found to 
 method for large scale production of Hydrogen from non-fossil sources.
 Below is a basic overview of the steps involved in the electrolysis of water:
 
-* Water reacts at the anode to form Oxygen and positively charged Hydrogen ions
-(Protons).
+* Water reacts at the anode to form Oxygen and positively charged Hydrogen ions (Protons).
+
 <div class="center" style="width: auto; margin-left: auto; margin-right: auto;"> 2H<sub>2</sub>O --> O<sub>2</sub> + 4H<sup>+</sup> + 4e<sup>-</sup> </div>
 
-* The electrons flow through an external circuit and the hydrogen ions selectively move
-across the membrane to the cathode (see image 1)
+* The electrons flow through an external circuit and the hydrogen ions selectively move across the membrane to the cathode (see image 1)
 
-* At the cathode, Hydrogen ions combine with the electrons from the external circuit to
-form hydrogen gas.
+* At the cathode, Hydrogen ions combine with the electrons from the external circuit to form hydrogen gas.
 
 <div class="center" style="width: auto; margin-left: auto; margin-right: auto;"> 4H<sup>+</sup> + 4e<sup>-</sup> --> 2H<sub>2</sub> </div>
 
@@ -24,7 +22,7 @@ form hydrogen gas.
 
 ===Green House Gas Concerns from the Production of H<sub>2</sub>===
 Hydrogen generated from renewable sources of energy
-produce low specific Green house Gas (GHG) emissions
+produce low specific Greenhouse Gas (GHG) emissions
 compared to fossil fuels. Hydrogen powered fuel cell electric vehicles, FCEVs are also much
 more efficient than internal combustion engines. This results in a 90% lower distance-related
 GHG emission as compared to internal combustion engine vehicles running on fossil fuels (Shell
