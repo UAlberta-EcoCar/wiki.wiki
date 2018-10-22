@@ -1,0 +1,43 @@
+Vincent Dzuda October 4, 2018
+Student ID: 1500613
+University of Alberta
+
+
+This paper gives an overview of supercapacitors (also known as ultracapacitors or
+electrochemical capacitor, ECs): their structure and function, application in Fuel Cell Vehicles
+(FCVs) and future avenues in the field. Supercapacitors are used primarily in the automotive
+industry, hybrid transportation, grid stabilization, utility vehicles, and rail-system power models.<sup>1</sup>
+The bigger companies that make supercapacitors are Maxwell, Murata, and Tecate Group.
+Structure &amp; Function
+
+Generally, ECs have two electrodes separated by a selectively permeable membrane and
+an electrolyte (a mixture of anions and cations in a solvent e.g. water) that electrically connects
+the two through ions. When a voltage is applied across the electrodes, they become polarised and
+the ions in the electrolyte form an electric double layer that serves as a dielectric in a normal
+capacitor but with the thickness of a single molecule. This is termed the electrostatic double layer
+effect that leads to the very high capacitance of ECs. Another effect is electrochemical
+psuedocapacitance where an electron charge transfer occurs due to faradaic redox reactions at an
+electrode with specifically adsorbed ions on it. Pseudocapacitance only occurs when there is
+already an electrostatic double layer.<sup>2</sup?
+
+===Application===
+Apart from the ECs nigh on unlimited number of discharges and recharges (since there is
+no chemical change in the electrolyte, losses only occur due to evaporation effects and
+adsorption of electrolyte out of the EC), the other advantages of the EC particularly for FCVs
+are: “increased steady state stability when powering constant power loads, voltage and system
+performance stability during fuel cell dynamics (purging), increased fuel efficiency (i.e. reduced
+hydrogen consumption) and guarding against load transients as higher energy is stored while
+supplying lighter loads.”<sup>3</sup> Compared to fuel cell vehicles without energy storages, fuel cell-
+supercapacitor hybridization achieved fuel economy increases of up to 28%<sup>4</sup> . A drawback of the
+EC is that unlike normal capacitors it does not function on an AC.
+
+1 www.powerelectronics.com/alternative-energy/supercapacitors-past-present-and-future
+2 https://en.wikipedia.org/wiki/Supercapacitor
+3 “The role of supercapacitors in designing fuel cell powered portable applications” https://doi.org/10.1109/PESC.2008.4592311
+
+
+===Further Research===
+* Fuel Cell and Supercapacitor interaction.
+* Lightweight Graphene ECs.
+* Flow Battery (Professor William Chueh, Stanford University)
+* Supercapacitor Optimisation.
