@@ -16,7 +16,7 @@ This is a collection of general tutorials, advice, know how and guidelines. <br>
 [https://github.com/UAlberta-EcoCar/wiki/wiki/Fuel-Cell-Conditioning Conditioning Procedure] <br>
 [https://github.com/UAlberta-EcoCar/wiki/wiki/Pre-Race Pre-Race Procedure] <br>
 [https://github.com/UAlberta-EcoCar/wiki/wiki/Hydrogen-Supply-System Hydrogen Supply System] <br>
-[https://github.com/UAlberta-Ecocar/wiki/wiki/Importance-of-temperature-and-humidity Temperature and Humidity in PEMFC] <br>
+[https://github.com/UAlberta-Ecocar/wiki/wiki/Temperature-and-Humidity Temperature and Humidity in PEMFC] <br>
 [https://github.com/UAlberta-Ecocar/wiki/wiki/CVM-Summary CVM Summary] <br>
 
 == Design Documentation: ==
