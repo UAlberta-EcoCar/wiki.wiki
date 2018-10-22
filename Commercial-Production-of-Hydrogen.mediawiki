@@ -8,8 +8,8 @@ After a decade of intense work, direct electrolysis of liquid water is found to 
 method for large scale production of Hydrogen from non-fossil sources.
 Below is a basic overview of the steps involved in the electrolysis of water:
 
-* Water reacts at the anode to form Oxygen and positively charged Hydrogen ions
-(Protons).
+* Water reacts at the anode to form Oxygen and positively charged Hydrogen ions(Protons).
+
 <div class="center" style="width: auto; margin-left: auto; margin-right: auto;"> 2H<sub>2</sub>O --> O<sub>2</sub> + 4H<sup>+</sup> + 4e<sup>-</sup> </div>
 
 * The electrons flow through an external circuit and the hydrogen ions selectively move
