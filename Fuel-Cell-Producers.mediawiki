@@ -1,0 +1,51 @@
+==Ballard Power Systems==
+*Specializes in PEM fuel cells. Three major business segments: power products, technology solutions, protonex. 
+*Protonex: A subsidiary of Ballard, designs and manufactures Unmanned Aerial Vehicle (UAV) fuel cell solutions
+*Ballard is creating products for automotives; rail; transit buses; material handling; marine; and critical infrastructure power back ups in the case of a power outage. 
+**Got out of the automotive industry ten years ago because of how slow it is to start making profits 
+*Won a contract from two Chinese cities to supply them 300 fuel cell powered buses, which signals a beginning for public transportation powered by fuel cells 
+*Just beginning to make profit 
+
+==Hydrogenics==
+*Commercial and industrial hydrogen systems. 
+*Fuel cell products and hydrogen generation, built on water electrolysis and PEM technology. 
+*Mobility power and hydrogen refueling
+*Work largely with hydrogen generation, but are also developing fuel cells for transit such as hydrogen powered buses and trains. 
+
+==Nuvera Fuel Cells==
+*Offers PEM fuel cell stacks 
+*Focuses on creating cells for industrial purposes such as forklifts and other vehicles used for industrial transport 
+*Estimated 
+
+==Plug Power==
+*Self proclaimed lead in the commercially viable fuel cell market 
+*Work largely with industrial vehicles such as delivery trucks and forklifts 
+*Does not have large profits at the moment 
+
+==FuelCell Energy==
+*Produces fuel cells for large scale operations such as supplying entire small power grids
+*Focussed more on industrial type settings, and large operations requiring significant amounts of power 
+*Won a contract with the US government for further funding, won a contract with Almeda County, California, for a 1.4 megawatt fuel cell plant
+**Uses a solid oxide fuel cell -- solid electrolyte made of a metal oxide, operates at high temperatures 
+
+==Summary==
+Most fuel cell companies are small at the moment, and are attempting to expand the fuel cell market. Very few are reporting profit, although that does not mean that they are in danger of failure. The majority of fuel cell producers have currently focussed their efforts on other fields such as supplying critical power, and fuel cells for industrial purposes, as the automotive industry has historically not been very profitable due to a slow start to consumer demand for fuel cell cars. However, more and more car companies are placing their focus on creating hydrogen fuel cell cars. 
+
+===Various companies and their average five year revenue===
+
+{| class="wikitable"
+|-
+! Ballard Power Systems
+! Plug Power
+! FuelCell Energy
+|-
+| $63 Million
+| $61.2 Million
+| $152 Million
+|}
+
+==References==
+https://www.businesswire.com/news/home/20170907006529/en/Top-5-Vendors-Global-Fuel-Cells-Market
+https://www.plugpower.com/about-us/ 
+https://www.fuelcellenergy.com/products/#SureSource1500 
+https://www.wealthdaily.com/report/wealth-dailys-top-3-fuel-cell-stocks/1591 
