@@ -9,21 +9,21 @@ current that can be used to power whatever device it is part of.
 The fuel cell controller/relay board has four different relays; a start, charge, CAP, and motor
 relay. The relay socket types are VCF4-1000.
 
-===Startup Resisters (Starter)===
+==Startup Resisters (Starter)==
 Connects to Startup resisters, which are necessary for Startup of the fuel cell.
 
-===Charge===
+==Charge==
 Charge relays isolate batteries from each other, and parallels them when charging; it is basically
 a regulator in the case of having multiple batteries.
-===CAP===
+==CAP==
 These run current to the super capacitors. Super capacitors store energy within the car.
-===Motor===
+==Motor==
 Runs current to the motor controller, which connects to the motor.
 
-===Power Relay===
+==Power Relay==
 Provides power to the power board – provides 12V and 5V.
 
-===Ethernets===
+==Ethernets==
 The board has two ethernets – indicated as FCC 1 and FCC 2. The purpose of Ethernet FCC 1 is
 to switch relays on and off based on signals from the FCC. The purpose of Ethernet FCC 2 is to
 relay current and voltage data from the board to the FCC.

@@ -31,7 +31,7 @@
 ==Summary==
 Most fuel cell companies are small at the moment, and are attempting to expand the fuel cell market. Very few are reporting profit, although that does not mean that they are in danger of failure. The majority of fuel cell producers have currently focussed their efforts on other fields such as supplying critical power, and fuel cells for industrial purposes, as the automotive industry has historically not been very profitable due to a slow start to consumer demand for fuel cell cars. However, more and more car companies are placing their focus on creating hydrogen fuel cell cars. 
 
-===Various companies and their average five year revenue===
+====Various companies and their average five year revenue====
 
 {| class="wikitable"
 |-
