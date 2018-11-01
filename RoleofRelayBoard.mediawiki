@@ -1,0 +1,55 @@
+==Relays==
+Relays are electromagnetic switches that can turn electric currents on and off. The board itself
+has only small amounts of current running through it, so relays are used to translate the smaller
+current to larger current. They can be used as a switch to turn large currents on or off, or can be
+used to convert smaller currents to bigger ones. They function by being “activated” by small
+amounts of current; a small current is used to switch it “on”, and it will then switch on a bigger
+current that can be used to power whatever device it is part of.
+
+The fuel cell controller/relay board has four different relays; a start, charge, CAP, and motor
+relay. The relay socket types are VCF4-1000.
+
+===Startup Resisters (Starter)===
+Connects to Startup resisters, which are necessary for Startup of the fuel cell.
+
+===Charge===
+Charge relays isolate batteries from each other, and parallels them when charging; it is basically
+a regulator in the case of having multiple batteries.
+===CAP===
+These run current to the super capacitors. Super capacitors store energy within the car.
+===Motor===
+Runs current to the motor controller, which connects to the motor.
+
+===Power Relay===
+Provides power to the power board – provides 12V and 5V.
+
+===Ethernets===
+The board has two ethernets – indicated as FCC 1 and FCC 2. The purpose of Ethernet FCC 1 is
+to switch relays on and off based on signals from the FCC. The purpose of Ethernet FCC 2 is to
+relay current and voltage data from the board to the FCC.
+To change data from the board into data that can be processed by the FCC, shunt resistors are
+used to alter the input current into an output voltage, which is processed by current sensors
+into the usable data the FCC can use.
+
+2 Ethernets
+
+_R indicates the FCC is sending signals to the relays – these signals will open and close the relay.
+
+For CAP and the fuel cell, there are voltage and current. (no clue what this means)
+
+Current and voltage to the FCC
+
+Relay info is from the FCC
+
+FCC 2 goes from the rely board to the FCC
+
+FCC 1 is for relay control
+
+FCC 2 info about voltage and current ?data
+
+Current to voltage measurement – by shunt resistors
+
+IC current monitor reads this and sends it to the FCC
+
+ie. Shunt resistors outputs a voltage and sends it to the current sensor, which processes it and
+sends it to the FCC
